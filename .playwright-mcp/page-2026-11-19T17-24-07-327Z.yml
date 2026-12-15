@@ -1,0 +1,143 @@
+- generic [active] [ref=f1e1]:
+  - link "Lewati ke konten utama" [ref=f1e2] [cursor=pointer]:
+    - /url: "#admin-content"
+  - generic [ref=f1e3]:
+    - complementary [ref=f1e4]:
+      - link "SELI Content desk" [ref=f1e5] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/admin
+        - generic [aria-hidden] [ref=f1e6]: S
+        - generic [ref=f1e7]:
+          - strong [ref=f1e8]: SELI
+          - generic [ref=f1e9]: Content desk
+      - navigation "Navigasi administrator" [ref=f1e10]:
+        - paragraph [ref=f1e11]: Workspace
+        - link "Ringkasan" [ref=f1e12] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/admin
+          - generic [aria-hidden] [ref=f1e13]: "01"
+          - text: Ringkasan
+        - link "Artikel" [ref=f1e14] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/admin/articles
+          - generic [aria-hidden] [ref=f1e15]: "02"
+          - text: Artikel
+        - link "Portofolio" [ref=f1e16] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/admin/portfolios
+          - generic [aria-hidden] [ref=f1e17]: "03"
+          - text: Portofolio
+        - link "Komponen statis" [ref=f1e18] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/admin/settings
+          - generic [aria-hidden] [ref=f1e19]: "04"
+          - text: Komponen statis
+      - generic [ref=f1e20]:
+        - link "Lihat website" [ref=f1e21] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000
+          - text: Lihat website
+          - generic [aria-hidden] [ref=f1e22]: ↗
+        - button "Keluar" [ref=f1e24] [cursor=pointer]
+    - generic [ref=f1e25]:
+      - banner [ref=f1e26]:
+        - generic [ref=f1e27]:
+          - generic [ref=f1e28]: Administrator
+          - strong [ref=f1e29]: Admin Dummy
+        - time [ref=f1e30]: Kamis, 19 November 2026
+      - main [ref=f1e31]:
+        - generic [ref=f1e32]:
+          - generic [ref=f1e33]:
+            - paragraph [ref=f1e34]: Ringkasan konten
+            - heading "Selamat datang, Admin." [level=1] [ref=f1e35]
+            - generic [ref=f1e36]: Pantau dan perbarui seluruh konten website dari satu ruang kerja.
+          - link "+ Artikel baru" [ref=f1e37] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/admin/articles/create
+        - region "Statistik konten" [ref=f1e38]:
+          - article [ref=f1e39]:
+            - generic [ref=f1e40]: Artikel
+            - strong [ref=f1e41]: "7"
+            - generic [ref=f1e42]: 7 sudah terbit
+          - article [ref=f1e43]:
+            - generic [ref=f1e44]: Portofolio
+            - strong [ref=f1e45]: "6"
+            - generic [ref=f1e46]: 6 ditampilkan
+          - article [ref=f1e47]:
+            - generic [ref=f1e48]: Komponen statis
+            - strong [ref=f1e49]: "16"
+            - generic [ref=f1e50]: teks dapat dikelola
+          - article [ref=f1e51]:
+            - generic [ref=f1e52]: Status website
+            - strong [ref=f1e53]: Aktif
+            - generic [ref=f1e54]: konten tersinkron otomatis
+        - generic [ref=f1e55]:
+          - region "Artikel" [ref=f1e56]:
+            - generic [ref=f1e57]:
+              - generic [ref=f1e58]:
+                - paragraph [ref=f1e59]: Terakhir diperbarui
+                - heading "Artikel" [level=2] [ref=f1e60]
+              - link "Lihat semua" [ref=f1e61] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/admin/articles
+            - generic [ref=f1e62]:
+              - link "Cara Memilih Software House untuk Proyek Bisnis Bisnis Digital · 20 minutes ago Terbit" [ref=f1e63] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/admin/articles/1/edit
+                - generic [ref=f1e64]:
+                  - strong [ref=f1e65]: Cara Memilih Software House untuk Proyek Bisnis
+                  - generic [ref=f1e66]: Bisnis Digital · 20 minutes ago
+                - generic [ref=f1e67]: Terbit
+              - link "Mengapa Website Cepat Meningkatkan Konversi Web Development · 20 minutes ago Terbit" [ref=f1e68] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/admin/articles/2/edit
+                - generic [ref=f1e69]:
+                  - strong [ref=f1e70]: Mengapa Website Cepat Meningkatkan Konversi
+                  - generic [ref=f1e71]: Web Development · 20 minutes ago
+                - generic [ref=f1e72]: Terbit
+              - link "Kapan Bisnis Mulai Membutuhkan ERP? Software · 20 minutes ago Terbit" [ref=f1e73] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/admin/articles/3/edit
+                - generic [ref=f1e74]:
+                  - strong [ref=f1e75]: Kapan Bisnis Mulai Membutuhkan ERP?
+                  - generic [ref=f1e76]: Software · 20 minutes ago
+                - generic [ref=f1e77]: Terbit
+              - link "Fondasi Keamanan untuk Aplikasi Web Modern Teknologi · 20 minutes ago Terbit" [ref=f1e78] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/admin/articles/4/edit
+                - generic [ref=f1e79]:
+                  - strong [ref=f1e80]: Fondasi Keamanan untuk Aplikasi Web Modern
+                  - generic [ref=f1e81]: Teknologi · 20 minutes ago
+                - generic [ref=f1e82]: Terbit
+              - link "Redesain Website Tanpa Kehilangan SEO SEO · 20 minutes ago Terbit" [ref=f1e83] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/admin/articles/5/edit
+                - generic [ref=f1e84]:
+                  - strong [ref=f1e85]: Redesain Website Tanpa Kehilangan SEO
+                  - generic [ref=f1e86]: SEO · 20 minutes ago
+                - generic [ref=f1e87]: Terbit
+          - region "Portofolio" [ref=f1e88]:
+            - generic [ref=f1e89]:
+              - generic [ref=f1e90]:
+                - paragraph [ref=f1e91]: Terakhir diperbarui
+                - heading "Portofolio" [level=2] [ref=f1e92]
+              - link "Lihat semua" [ref=f1e93] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/admin/portfolios
+            - generic [ref=f1e94]:
+              - link "Portal Layanan Publik Website · 2026 Aktif" [ref=f1e95] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/admin/portfolios/1/edit
+                - generic [ref=f1e96]:
+                  - strong [ref=f1e97]: Portal Layanan Publik
+                  - generic [ref=f1e98]: Website · 2026
+                - generic [ref=f1e99]: Aktif
+              - link "Sistem Operasional Retail Enterprise · 2025 Aktif" [ref=f1e100] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/admin/portfolios/2/edit
+                - generic [ref=f1e101]:
+                  - strong [ref=f1e102]: Sistem Operasional Retail
+                  - generic [ref=f1e103]: Enterprise · 2025
+                - generic [ref=f1e104]: Aktif
+              - link "Platform Belajar Nusantara Edutech · 2025 Aktif" [ref=f1e105] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/admin/portfolios/3/edit
+                - generic [ref=f1e106]:
+                  - strong [ref=f1e107]: Platform Belajar Nusantara
+                  - generic [ref=f1e108]: Edutech · 2025
+                - generic [ref=f1e109]: Aktif
+              - link "Aplikasi Layanan Lapangan Mobile · 2024 Aktif" [ref=f1e110] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/admin/portfolios/4/edit
+                - generic [ref=f1e111]:
+                  - strong [ref=f1e112]: Aplikasi Layanan Lapangan
+                  - generic [ref=f1e113]: Mobile · 2024
+                - generic [ref=f1e114]: Aktif
+              - link "Company Profile Manufaktur Website · 2024 Aktif" [ref=f1e115] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/admin/portfolios/5/edit
+                - generic [ref=f1e116]:
+                  - strong [ref=f1e117]: Company Profile Manufaktur
+                  - generic [ref=f1e118]: Website · 2024
+                - generic [ref=f1e119]: Aktif

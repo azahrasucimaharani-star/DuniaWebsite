@@ -1,0 +1,252 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link [ref=e5] [cursor=pointer]:
+          - /url: https://selicorp.com
+          - img "SELI Logo" [ref=e6]
+        - list [ref=e8]:
+          - listitem [ref=e9]:
+            - link "Beranda" [ref=e10] [cursor=pointer]:
+              - /url: https://selicorp.com
+          - listitem [ref=e11]:
+            - link "Tentang Kami" [ref=e12] [cursor=pointer]:
+              - /url: https://selicorp.com/about
+          - listitem [ref=e13]:
+            - link "Layanan " [ref=e14] [cursor=pointer]:
+              - /url: https://selicorp.com/services
+              - text: Layanan
+              - generic [ref=e15]: 
+            - text:    
+          - listitem [ref=e16]:
+            - link "Referensi" [ref=e17] [cursor=pointer]:
+              - /url: https://selicorp.com/projects
+          - listitem [ref=e18]:
+            - link "Blog" [ref=e19] [cursor=pointer]:
+              - /url: https://selicorp.com/blogs
+          - listitem [ref=e20]:
+            - link "Kontak" [ref=e21] [cursor=pointer]:
+              - /url: https://selicorp.com/contact
+          - listitem [ref=e22]:
+            - link " Hubungi Kami" [ref=e23] [cursor=pointer]:
+              - /url: https://selicorp.com/whatsapp
+              - generic [ref=e24]: 
+              - generic [ref=e25]: Hubungi Kami
+  - main [ref=e26]:
+    - generic [ref=e30]:
+      - heading "Tentang Kami" [level=1] [ref=e31]
+      - paragraph [ref=e32]: Mengenal lebih dekat PT Semanggi Lentera Indonesia, software house Indonesia dengan komitmen memberikan solusi jasa pembuatan website profesional dan pengembangan aplikasi kustom untuk bisnis Anda.
+    - generic [ref=e37]:
+      - generic [ref=e38]: 
+      - generic [ref=e40]:
+        - heading "PROFIL PERUSAHAAN" [level=2] [ref=e41]
+        - paragraph [ref=e42]: Kami hadir sebagai mitra teknologi terpercaya untuk mendukung transformasi digital bisnis Anda. Sebagai software house profesional, PT Semanggi Lentera Indonesia menawarkan solusi lengkap mulai dari pengembangan website, aplikasi mobile, hingga sistem informasi perusahaan yang disesuaikan dengan kebutuhan spesifik Anda.
+        - generic [ref=e43]:
+          - list [ref=e45]:
+            - listitem [ref=e46]:
+              - generic [ref=e47]: 
+              - text: SOLUSI INOVATIF
+            - listitem [ref=e48]:
+              - generic [ref=e49]: 
+              - text: PENGEMBANGAN PROFESIONAL
+            - listitem [ref=e50]:
+              - generic [ref=e51]: 
+              - text: TEKNOLOGI TERKINI
+            - listitem [ref=e52]:
+              - generic [ref=e53]: 
+              - text: DUKUNGAN PENUH
+          - list [ref=e55]:
+            - listitem [ref=e56]:
+              - generic [ref=e57]: 
+              - text: KODE BERKUALITAS
+            - listitem [ref=e58]:
+              - generic [ref=e59]: 
+              - text: KEAMANAN TERJAMIN
+            - listitem [ref=e60]:
+              - generic [ref=e61]: 
+              - text: PERFORMA TINGGI
+            - listitem [ref=e62]:
+              - generic [ref=e63]: 
+              - text: SCALABLE & RELIABLE
+        - generic [ref=e64]:
+          - link "KONSULTASI SEKARANG" [ref=e65] [cursor=pointer]:
+            - /url: https://selicorp.com/contact
+          - link "LIHAT LAYANAN" [ref=e66] [cursor=pointer]:
+            - /url: https://selicorp.com/services
+    - generic [ref=e69]:
+      - generic [ref=e71]:
+        - generic [ref=e72]: 
+        - heading "VISI" [level=3] [ref=e74]
+        - paragraph [ref=e75]: Menjadi perusahaan teknologi dan pengembangan perangkat lunak terdepan di Indonesia yang memberikan solusi digital inovatif dan berdampak positif bagi kemajuan bisnis klien.
+      - generic [ref=e77]:
+        - generic [ref=e78]: 
+        - heading "MISI" [level=3] [ref=e80]
+        - list [ref=e81]:
+          - listitem [ref=e82]: Mengembangkan solusi perangkat lunak yang inovatif, efisien, dan berkualitas tinggi.
+          - listitem [ref=e83]: Memberikan layanan konsultasi IT yang profesional dan berorientasi pada kepuasan klien.
+          - listitem [ref=e84]: Membangun kemitraan strategis jangka panjang dengan klien dari berbagai sektor industri.
+          - listitem [ref=e85]: Menghadirkan transformasi digital yang tepat guna untuk meningkatkan efisiensi operasional.
+          - listitem [ref=e86]: Terus berinovasi dan mengadopsi perkembangan teknologi terbaru.
+    - generic [ref=e89]:
+      - generic [ref=e90]:
+        - heading "50+" [level=2] [ref=e91]
+        - paragraph [ref=e92]: Proyek Selesai
+      - generic [ref=e93]:
+        - heading "50+" [level=2] [ref=e94]
+        - paragraph [ref=e95]: Klien Puas
+      - generic [ref=e96]:
+        - heading "10+" [level=2] [ref=e97]
+        - paragraph [ref=e98]: Tenaga Ahli
+      - generic [ref=e99]:
+        - heading "3+" [level=2] [ref=e100]
+        - paragraph [ref=e101]: Tahun Pengalaman
+    - generic [ref=e104]:
+      - generic [ref=e105]:
+        - heading "Cerita Kami" [level=2] [ref=e106]
+        - paragraph [ref=e107]: PT Semanggi Lentera Indonesia adalah badan usaha resmi berbentuk Perseroan Terbatas yang didirikan dengan visi untuk menjembatani kesenjangan teknologi bagi pelaku bisnis di Indonesia. Berawal dari sebuah tim kecil yang bersemangat dalam dunia pengembangan perangkat lunak, kini kami telah berkembang menjadi mitra strategis bagi berbagai perusahaan berskala nasional.
+        - paragraph [ref=e108]: Kami percaya bahwa teknologi seharusnya mempermudah, bukan mempersulit. Itulah mengapa setiap baris kode yang kami tulis dan setiap sistem yang kami rancang selalu mengutamakan kemudahan penggunaan dan efektivitas hasil.
+      - generic [ref=e110]:
+        - generic [ref=e112]:
+          - generic [ref=e113]: 
+          - heading "Integritas" [level=5] [ref=e114]
+          - paragraph [ref=e115]: Membangun kepercayaan melalui kejujuran dan transparansi.
+        - generic [ref=e117]:
+          - generic [ref=e118]: 
+          - heading "Inovasi" [level=5] [ref=e119]
+          - paragraph [ref=e120]: Selalu mencari cara baru dan lebih baik untuk solusi Anda.
+    - generic [ref=e122]:
+      - heading "Teknologi Yang Kami Gunakan" [level=2] [ref=e125]
+      - generic [ref=e128]:
+        - generic [ref=e129]:
+          - generic [ref=e130]: 
+          - paragraph [ref=e131]: Laravel
+        - generic [ref=e132]:
+          - generic [ref=e133]: 
+          - paragraph [ref=e134]: React
+        - generic [ref=e135]:
+          - generic [ref=e136]: 
+          - paragraph [ref=e137]: Vue.js
+        - generic [ref=e138]:
+          - generic [ref=e139]: 
+          - paragraph [ref=e140]: Node.js
+        - generic [ref=e141]:
+          - generic [ref=e142]: 
+          - paragraph [ref=e143]: Python
+        - generic [ref=e144]:
+          - generic [ref=e145]: 
+          - paragraph [ref=e146]: PHP
+        - generic [ref=e147]:
+          - generic [ref=e148]: 
+          - paragraph [ref=e149]: JavaScript
+        - generic [ref=e150]:
+          - generic [ref=e151]: 
+          - paragraph [ref=e152]: AWS
+        - generic [ref=e153]:
+          - generic [ref=e154]: 
+          - paragraph [ref=e155]: Docker
+        - generic [ref=e156]:
+          - generic [ref=e157]: 
+          - paragraph [ref=e158]: GitHub
+        - generic [ref=e159]:
+          - generic [ref=e160]: 
+          - paragraph [ref=e161]: Laravel
+        - generic [ref=e162]:
+          - generic [ref=e163]: 
+          - paragraph [ref=e164]: React
+        - generic [ref=e165]:
+          - generic [ref=e166]: 
+          - paragraph [ref=e167]: Vue.js
+        - generic [ref=e168]:
+          - generic [ref=e169]: 
+          - paragraph [ref=e170]: Node.js
+        - generic [ref=e171]:
+          - generic [ref=e172]: 
+          - paragraph [ref=e173]: Python
+        - generic [ref=e174]:
+          - generic [ref=e175]: 
+          - paragraph [ref=e176]: PHP
+        - generic [ref=e177]:
+          - generic [ref=e178]: 
+          - paragraph [ref=e179]: JavaScript
+        - generic [ref=e180]:
+          - generic [ref=e181]: 
+          - paragraph [ref=e182]: AWS
+        - generic [ref=e183]:
+          - generic [ref=e184]: 
+          - paragraph [ref=e185]: Docker
+        - generic [ref=e186]:
+          - generic [ref=e187]: 
+          - paragraph [ref=e188]: GitHub
+    - generic [ref=e190]:
+      - heading "Butuh Konsultasi IT?" [level=2] [ref=e191]
+      - paragraph [ref=e192]: Hubungi kami sekarang untuk mendiskusikan kebutuhan sistem dan aplikasi Anda!
+      - link " Hubungi Kami" [ref=e193] [cursor=pointer]:
+        - /url: https://selicorp.com/whatsapp
+        - generic [ref=e194]: 
+        - text: Hubungi Kami
+  - contentinfo [ref=e195]:
+    - generic [ref=e200]:
+      - generic [ref=e201]:
+        - generic [ref=e202]:
+          - link [ref=e203] [cursor=pointer]:
+            - /url: https://selicorp.com
+            - img "SELI" [ref=e204]
+          - paragraph [ref=e205]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+        - generic [ref=e206]:
+          - heading "Navigasi" [level=6] [ref=e207]
+          - list [ref=e208]:
+            - listitem [ref=e209]:
+              - link "› Beranda" [ref=e210] [cursor=pointer]:
+                - /url: https://selicorp.com
+            - listitem [ref=e211]:
+              - link "› Tentang Kami" [ref=e212] [cursor=pointer]:
+                - /url: https://selicorp.com/about
+            - listitem [ref=e213]:
+              - link "› Layanan" [ref=e214] [cursor=pointer]:
+                - /url: https://selicorp.com/services
+            - listitem [ref=e215]:
+              - link "› Produk" [ref=e216] [cursor=pointer]:
+                - /url: https://selicorp.com/products
+            - listitem [ref=e217]:
+              - link "› Referensi" [ref=e218] [cursor=pointer]:
+                - /url: https://selicorp.com/projects
+            - listitem [ref=e219]:
+              - link "› Blog" [ref=e220] [cursor=pointer]:
+                - /url: https://selicorp.com/blogs
+            - listitem [ref=e221]:
+              - link "› Kontak" [ref=e222] [cursor=pointer]:
+                - /url: https://selicorp.com/contact
+        - generic [ref=e223]:
+          - heading "Layanan" [level=6] [ref=e224]
+          - list [ref=e225]:
+            - listitem [ref=e226]:
+              - link "› Software Development" [ref=e227] [cursor=pointer]:
+                - /url: https://selicorp.com/services/software-development
+            - listitem [ref=e228]:
+              - link "› Web Programming" [ref=e229] [cursor=pointer]:
+                - /url: https://selicorp.com/services/web-programming
+        - generic [ref=e230]:
+          - heading "Kontak Kami" [level=6] [ref=e231]
+          - list [ref=e232]:
+            - listitem [ref=e233]:
+              - generic [ref=e234]: 
+              - generic [ref=e236]: Jln. Ngadinegaran MJ III No. 144, Mantrijeron, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55143
+            - listitem [ref=e237]:
+              - generic [ref=e238]: 
+              - link "1234567890" [ref=e240] [cursor=pointer]:
+                - /url: tel:+1234567890
+            - listitem [ref=e241]:
+              - generic [ref=e242]: 
+              - link "Chat via WhatsApp" [ref=e244] [cursor=pointer]:
+                - /url: https://selicorp.com/whatsapp
+            - listitem [ref=e245]:
+              - generic [ref=e246]: 
+              - link "selicorp@selicorp.com" [ref=e248] [cursor=pointer]:
+                - /url: mailto:selicorp@selicorp.com
+      - paragraph [ref=e251]:
+        - text: © 2026
+        - strong [ref=e252]: PT Semanggi Lentera Indonesia
+        - text: . Hak Cipta Dilindungi.
+  - link "Konsultasi Sekarang" [ref=e253] [cursor=pointer]:
+    - /url: https://selicorp.com/whatsapp
+    - generic [ref=e254]: 

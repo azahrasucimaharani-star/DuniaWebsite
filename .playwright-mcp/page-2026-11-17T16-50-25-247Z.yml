@@ -1,0 +1,171 @@
+- generic [active] [ref=f12e1]:
+  - link "Lewati ke konten utama" [ref=f12e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f12e3]:
+    - generic [ref=f12e4]:
+      - link "SELI, kembali ke Beranda" [ref=f12e5] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000
+        - strong [ref=f12e10]: SELI
+      - navigation "Navigasi utama" [ref=f12e11]:
+        - list [ref=f12e12]:
+          - listitem [ref=f12e13]:
+            - link "Beranda" [ref=f12e14] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000
+          - listitem [ref=f12e15]:
+            - link "Tentang Kami" [ref=f12e16] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/about
+          - listitem [ref=f12e17]:
+            - button "Layanan" [ref=f12e18] [cursor=pointer]
+          - listitem [ref=f12e21]:
+            - link "Referensi" [ref=f12e22] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/projects
+          - listitem [ref=f12e23]:
+            - link "Blog" [ref=f12e24] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/blogs
+          - listitem [ref=f12e25]:
+            - link "Kontak" [ref=f12e26] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+      - link "Hubungi Kami" [ref=f12e27] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/whatsapp
+  - main [ref=f12e31]:
+    - region "Dari website hingga sistem enterprise." [ref=f12e32]:
+      - generic [ref=f12e33]:
+        - generic [ref=f12e34]:
+          - generic [ref=f12e35]: Layanan SELI
+          - heading "Dari website hingga sistem enterprise." [level=1] [ref=f12e37]
+        - paragraph [ref=f12e39]: Pilih fondasi digital yang sesuai tahap bisnis Anda. Seluruh layanan dapat disesuaikan, diintegrasikan, dan dikembangkan bertahap.
+    - region "Website yang bekerja untuk bisnis" [ref=f12e40]:
+      - generic [ref=f12e41]:
+        - generic [ref=f12e42]: 01 / Web Programming
+        - heading "Website yang bekerja untuk bisnis" [level=2] [ref=f12e44]
+        - paragraph [ref=f12e45]: Cepat, responsif, mudah dikelola, dan dibangun dengan struktur yang sehat.
+      - generic [ref=f12e46]:
+        - article [ref=f12e47]:
+          - text: "02"
+          - heading "Web Programming" [level=3] [ref=f12e48]
+          - paragraph [ref=f12e49]: Website responsif, cepat, dan modern untuk memperkuat identitas digital dan kredibilitas perusahaan Anda.
+          - link "Lihat layanan" [ref=f12e50] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/services/detail/web-programming
+            - text: Lihat layanan ↗
+        - article [ref=f12e51]:
+          - text: "03"
+          - heading "Company Profile & UMKM" [level=3] [ref=f12e52]
+          - paragraph [ref=f12e53]: Website profesional untuk memperkuat kredibilitas, memperjelas layanan, dan membuka peluang bisnis baru.
+          - link "Lihat layanan" [ref=f12e54] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/services/detail/company-profile
+            - text: Lihat layanan ↗
+        - article [ref=f12e55]:
+          - text: "04"
+          - heading "Landing Page" [level=3] [ref=f12e56]
+          - paragraph [ref=f12e57]: Halaman kampanye fokus konversi untuk produk, promosi, peluncuran, dan pengumpulan prospek.
+          - link "Lihat layanan" [ref=f12e58] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/services/detail/landing-page
+            - text: Lihat layanan ↗
+        - article [ref=f12e59]:
+          - text: "05"
+          - heading "Custom Development" [level=3] [ref=f12e60]
+          - paragraph [ref=f12e61]: Aplikasi web khusus yang mengikuti proses, aturan, dan kebutuhan unik organisasi Anda.
+          - link "Lihat layanan" [ref=f12e62] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/services/detail/custom-development
+            - text: Lihat layanan ↗
+        - article [ref=f12e63]:
+          - text: "06"
+          - heading "Redesain Website" [level=3] [ref=f12e64]
+          - paragraph [ref=f12e65]: Penyegaran visual dan pengalaman pengguna tanpa kehilangan nilai yang sudah dibangun.
+          - link "Lihat layanan" [ref=f12e66] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/services/detail/redesain-website
+            - text: Lihat layanan ↗
+        - article [ref=f12e67]:
+          - text: "07"
+          - heading "Perbaikan Website" [level=3] [ref=f12e68]
+          - paragraph [ref=f12e69]: Penanganan bug, masalah performa, keamanan, dan kompatibilitas pada website aktif.
+          - link "Lihat layanan" [ref=f12e70] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/services/detail/perbaikan-website
+            - text: Lihat layanan ↗
+    - region "Sistem custom tanpa kompromi proses" [ref=f12e71]:
+      - generic [ref=f12e72]:
+        - generic [ref=f12e73]: 02 / Software Development
+        - heading "Sistem custom tanpa kompromi proses" [level=2] [ref=f12e75]
+        - paragraph [ref=f12e76]: Solusi modular untuk mengotomatisasi pekerjaan, menghubungkan data, dan menumbuhkan kapasitas bisnis.
+      - article [ref=f12e78]:
+        - generic [ref=f12e79]: "01"
+        - heading "Software Development" [level=3] [ref=f12e80]
+        - paragraph [ref=f12e81]: Sistem aplikasi kustom yang dirancang khusus untuk mengotomatisasi dan meningkatkan efisiensi proses bisnis Anda.
+        - list [ref=f12e82]:
+          - listitem [ref=f12e83]: Aplikasi Mobile
+          - listitem [ref=f12e84]: Sistem Enterprise (ERP)
+          - listitem [ref=f12e85]: E-Commerce & Marketplace
+          - listitem [ref=f12e86]: Edutech & LMS
+          - listitem [ref=f12e87]: Integrasi API
+        - link "Lihat layanan" [ref=f12e88] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/services/detail/software-development
+          - text: Lihat layanan ↗
+    - region "Siap Memulai Proyek Anda?" [ref=f12e89]:
+      - generic [ref=f12e91]:
+        - generic [ref=f12e92]: Mari Mulai
+        - heading "Siap Memulai Proyek Anda?" [level=2] [ref=f12e94]
+        - paragraph [ref=f12e95]: Konsultasikan kebutuhan IT Anda sekarang, gratis dan tanpa kewajiban.
+        - link "Hubungi Kami Sekarang" [ref=f12e96] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/whatsapp
+  - contentinfo [ref=f12e100]:
+    - generic [ref=f12e101]:
+      - generic [ref=f12e102]:
+        - generic [ref=f12e103]:
+          - link "SELI, kembali ke Beranda" [ref=f12e104] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000
+            - strong [ref=f12e109]: SELI
+          - paragraph [ref=f12e110]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+          - link "selicorp@selicorp.com" [ref=f12e111] [cursor=pointer]:
+            - /url: mailto:selicorp@selicorp.com
+        - navigation "Jelajahi" [ref=f12e116]:
+          - heading "Jelajahi" [level=2] [ref=f12e117]
+          - list [ref=f12e118]:
+            - listitem [ref=f12e119]:
+              - link "Beranda" [ref=f12e120] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000
+            - listitem [ref=f12e121]:
+              - link "Layanan" [ref=f12e122] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services
+            - listitem [ref=f12e123]:
+              - link "Referensi" [ref=f12e124] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/projects
+            - listitem [ref=f12e125]:
+              - link "Tentang Kami" [ref=f12e126] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/about
+            - listitem [ref=f12e127]:
+              - link "Kontak" [ref=f12e128] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/contact
+        - navigation "Layanan Kami" [ref=f12e129]:
+          - heading "Layanan Kami" [level=2] [ref=f12e130]
+          - list [ref=f12e131]:
+            - listitem [ref=f12e132]:
+              - link "Web Programming" [ref=f12e133] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/web-programming
+            - listitem [ref=f12e134]:
+              - link "Software Development" [ref=f12e135] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/software-development
+            - listitem [ref=f12e136]:
+              - link "Company Profile & UMKM" [ref=f12e137] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/company-profile
+            - listitem [ref=f12e138]:
+              - link "Redesain Website" [ref=f12e139] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/redesain-website
+        - generic [ref=f12e140]:
+          - heading "Hubungi Kami" [level=2] [ref=f12e141]
+          - generic [ref=f12e142]:
+            - link "Kontak & kerja sama" [ref=f12e143] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+              - text: Kontak & kerja sama
+              - generic [aria-hidden] [ref=f12e144]: ↗
+            - link "WhatsApp · 1234567890" [ref=f12e145] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/whatsapp
+            - link "Yogyakarta, Indonesia" [ref=f12e146] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=Jln.+Ngadinegaran+MJ+III+No.+144%2C+Mantrijeron%2C+Kota+Yogyakarta%2C+DI+Yogyakarta+55143
+      - generic [ref=f12e147]:
+        - paragraph [ref=f12e148]: © 2026 PT Semanggi Lentera Indonesia. Hak Cipta Dilindungi.
+        - link "Kembali ke atas" [ref=f12e149] [cursor=pointer]:
+          - /url: "#main-content"
+          - text: Kembali ke atas ↑
+  - link "Konsultasi sekarang melalui WhatsApp" [ref=f12e150] [cursor=pointer]:
+    - /url: http://127.0.0.1:8000/whatsapp
+    - generic [ref=f12e154]: Konsultasi Sekarang

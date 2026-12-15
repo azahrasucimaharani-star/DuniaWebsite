@@ -1,0 +1,124 @@
+- generic [active] [ref=f9e1]:
+  - link "Lewati ke konten utama" [ref=f9e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f9e3]:
+    - generic [ref=f9e4]:
+      - link "SELI, kembali ke Beranda" [ref=f9e5] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000
+        - strong [ref=f9e10]: SELI
+      - navigation "Navigasi utama" [ref=f9e11]:
+        - list [ref=f9e12]:
+          - listitem [ref=f9e13]:
+            - link "Beranda" [ref=f9e14] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000
+          - listitem [ref=f9e15]:
+            - link "Tentang Kami" [ref=f9e16] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/about
+          - listitem [ref=f9e17]:
+            - button "Layanan" [ref=f9e18] [cursor=pointer]
+          - listitem [ref=f9e21]:
+            - link "Referensi" [ref=f9e22] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/projects
+          - listitem [ref=f9e23]:
+            - link "Blog" [ref=f9e24] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/blogs
+          - listitem [ref=f9e25]:
+            - link "Kontak" [ref=f9e26] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+      - link "Hubungi Kami" [ref=f9e27] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/whatsapp
+  - main [ref=f9e31]:
+    - article [ref=f9e32]:
+      - generic [ref=f9e33]:
+        - generic [ref=f9e34]: Bisnis Digital
+        - heading "Cara Memilih Software House untuk Proyek Bisnis" [level=1] [ref=f9e36]
+        - paragraph [ref=f9e37]: Panduan menilai proses, kemampuan teknis, komunikasi, dan dukungan jangka panjang sebelum memilih partner.
+        - generic [ref=f9e38]:
+          - generic [ref=f9e39]: Tim SELI
+          - time [ref=f9e40]: 12 November 2026
+          - generic [ref=f9e41]: 6 menit baca
+      - generic [ref=f9e43]: SELI · Insight
+      - generic [ref=f9e44]:
+        - complementary [ref=f9e45]:
+          - generic [ref=f9e46]: Bagikan
+          - link "LinkedIn" [ref=f9e47] [cursor=pointer]:
+            - /url: https://www.linkedin.com/sharing/share-offsite/?url=http%3A%2F%2F127.0.0.1%3A8000%2Fblogs%2Fmemilih-software-house
+          - link "X / Twitter" [ref=f9e48] [cursor=pointer]:
+            - /url: https://twitter.com/intent/tweet?url=http%3A%2F%2F127.0.0.1%3A8000%2Fblogs%2Fmemilih-software-house
+        - generic [ref=f9e49]:
+          - paragraph [ref=f9e50]: Software house yang tepat tidak hanya mampu menulis kode. Partner terbaik membantu memperjelas masalah bisnis, menguji asumsi, dan merancang solusi yang realistis.
+          - heading "Fokus pada dampak, bukan sekadar fitur" [level=2] [ref=f9e51]
+          - paragraph [ref=f9e52]: Mulailah dengan meninjau proses discovery, cara tim menyampaikan estimasi, serta kualitas dokumentasinya. Portofolio penting, tetapi transparansi kerja dan pola komunikasi jauh lebih menentukan keberhasilan proyek.
+          - paragraph [ref=f9e53]: Pastikan ruang lingkup, tahapan persetujuan, dukungan setelah peluncuran, dan kepemilikan aset digital tertulis dengan jelas sejak awal.
+          - blockquote [ref=f9e54]: Teknologi yang baik terasa sederhana karena keputusan kompleks telah diselesaikan di balik layar.
+          - heading "Langkah berikutnya" [level=2] [ref=f9e55]
+          - paragraph [ref=f9e56]: Mulailah dari tujuan yang jelas, prioritaskan kebutuhan pengguna, lalu ukur hasilnya secara konsisten. Pendekatan bertahap membuat investasi digital lebih terkendali.
+    - region "Diskusikan ide Anda dengan tim SELI" [ref=f9e57]:
+      - generic [ref=f9e59]:
+        - generic [ref=f9e60]: Mari Mulai
+        - heading "Diskusikan ide Anda dengan tim SELI" [level=2] [ref=f9e62]
+        - paragraph [ref=f9e63]: Konsultasi awal gratis untuk membantu Anda melihat peluang dan risiko dengan lebih jelas.
+        - link "Hubungi Kami Sekarang" [ref=f9e64] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/whatsapp
+  - contentinfo [ref=f9e68]:
+    - generic [ref=f9e69]:
+      - generic [ref=f9e70]:
+        - generic [ref=f9e71]:
+          - link "SELI, kembali ke Beranda" [ref=f9e72] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000
+            - strong [ref=f9e77]: SELI
+          - paragraph [ref=f9e78]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+          - link "selicorp@selicorp.com" [ref=f9e79] [cursor=pointer]:
+            - /url: mailto:selicorp@selicorp.com
+        - navigation "Jelajahi" [ref=f9e84]:
+          - heading "Jelajahi" [level=2] [ref=f9e85]
+          - list [ref=f9e86]:
+            - listitem [ref=f9e87]:
+              - link "Beranda" [ref=f9e88] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000
+            - listitem [ref=f9e89]:
+              - link "Layanan" [ref=f9e90] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services
+            - listitem [ref=f9e91]:
+              - link "Referensi" [ref=f9e92] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/projects
+            - listitem [ref=f9e93]:
+              - link "Tentang Kami" [ref=f9e94] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/about
+            - listitem [ref=f9e95]:
+              - link "Kontak" [ref=f9e96] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/contact
+        - navigation "Layanan Kami" [ref=f9e97]:
+          - heading "Layanan Kami" [level=2] [ref=f9e98]
+          - list [ref=f9e99]:
+            - listitem [ref=f9e100]:
+              - link "Web Programming" [ref=f9e101] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/web-programming
+            - listitem [ref=f9e102]:
+              - link "Software Development" [ref=f9e103] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/software-development
+            - listitem [ref=f9e104]:
+              - link "Company Profile & UMKM" [ref=f9e105] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/company-profile
+            - listitem [ref=f9e106]:
+              - link "Redesain Website" [ref=f9e107] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/redesain-website
+        - generic [ref=f9e108]:
+          - heading "Hubungi Kami" [level=2] [ref=f9e109]
+          - generic [ref=f9e110]:
+            - link "Kontak & kerja sama" [ref=f9e111] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+              - text: Kontak & kerja sama
+              - generic [aria-hidden] [ref=f9e112]: ↗
+            - link "WhatsApp · 1234567890" [ref=f9e113] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/whatsapp
+            - link "Yogyakarta, Indonesia" [ref=f9e114] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=Jln.+Ngadinegaran+MJ+III+No.+144%2C+Mantrijeron%2C+Kota+Yogyakarta%2C+DI+Yogyakarta+55143
+      - generic [ref=f9e115]:
+        - paragraph [ref=f9e116]: © 2026 PT Semanggi Lentera Indonesia. Hak Cipta Dilindungi.
+        - link "Kembali ke atas" [ref=f9e117] [cursor=pointer]:
+          - /url: "#main-content"
+          - text: Kembali ke atas ↑
+  - link "Konsultasi sekarang melalui WhatsApp" [ref=f9e118] [cursor=pointer]:
+    - /url: http://127.0.0.1:8000/whatsapp
+    - generic [ref=f9e122]: Konsultasi Sekarang

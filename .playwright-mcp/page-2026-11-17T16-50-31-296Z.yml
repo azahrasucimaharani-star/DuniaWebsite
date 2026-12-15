@@ -1,0 +1,163 @@
+- generic [active] [ref=f13e1]:
+  - link "Lewati ke konten utama" [ref=f13e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f13e3]:
+    - generic [ref=f13e4]:
+      - link "SELI, kembali ke Beranda" [ref=f13e5] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000
+        - strong [ref=f13e10]: SELI
+      - navigation "Navigasi utama" [ref=f13e11]:
+        - list [ref=f13e12]:
+          - listitem [ref=f13e13]:
+            - link "Beranda" [ref=f13e14] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000
+          - listitem [ref=f13e15]:
+            - link "Tentang Kami" [ref=f13e16] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/about
+          - listitem [ref=f13e17]:
+            - button "Layanan" [ref=f13e18] [cursor=pointer]
+          - listitem [ref=f13e21]:
+            - link "Referensi" [ref=f13e22] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/projects
+          - listitem [ref=f13e23]:
+            - link "Blog" [ref=f13e24] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/blogs
+          - listitem [ref=f13e25]:
+            - link "Kontak" [ref=f13e26] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+      - link "Hubungi Kami" [ref=f13e27] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/whatsapp
+  - main [ref=f13e31]:
+    - region "Sistem digital untuk konteks yang berbeda." [ref=f13e32]:
+      - generic [ref=f13e33]:
+        - generic [ref=f13e34]:
+          - generic [ref=f13e35]: Referensi
+          - heading "Sistem digital untuk konteks yang berbeda." [level=1] [ref=f13e37]
+        - paragraph [ref=f13e39]: Setiap proyek dimulai dari masalah nyata. Jelajahi contoh pendekatan kami di berbagai industri dan format produk.
+    - region "Daftar proyek" [ref=f13e40]:
+      - heading "Daftar proyek" [level=2] [ref=f13e41]
+      - group "Filter kategori" [ref=f13e42]:
+        - button "Semua" [pressed] [ref=f13e43] [cursor=pointer]
+        - button "Website" [ref=f13e44] [cursor=pointer]
+        - button "Enterprise" [ref=f13e45] [cursor=pointer]
+        - button "Edutech" [ref=f13e46] [cursor=pointer]
+        - button "Mobile" [ref=f13e47] [cursor=pointer]
+        - button "E-Commerce" [ref=f13e48] [cursor=pointer]
+      - generic [ref=f13e49]:
+        - article [ref=f13e50]:
+          - link [ref=f13e51] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/projects/portal-layanan-publik
+            - generic [ref=f13e53]: "2026"
+            - generic [ref=f13e54]:
+              - text: Website
+              - heading "Portal Layanan Publik" [level=3] [ref=f13e55]
+              - paragraph [ref=f13e56]: Portal informasi dan layanan digital dengan navigasi yang inklusif dan performa tinggi.
+        - article [ref=f13e57]:
+          - link [ref=f13e58] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/projects/sistem-operasional-retail
+            - generic [ref=f13e60]: "2025"
+            - generic [ref=f13e61]:
+              - text: Enterprise
+              - heading "Sistem Operasional Retail" [level=3] [ref=f13e62]
+              - paragraph [ref=f13e63]: Sistem terpadu untuk inventori, penjualan, dan pelaporan lintas cabang.
+        - article [ref=f13e64]:
+          - link [ref=f13e65] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/projects/platform-belajar-nusantara
+            - generic [ref=f13e67]: "2025"
+            - generic [ref=f13e68]:
+              - text: Edutech
+              - heading "Platform Belajar Nusantara" [level=3] [ref=f13e69]
+              - paragraph [ref=f13e70]: Ruang belajar digital yang menghubungkan pengajar, siswa, materi, dan evaluasi.
+        - article [ref=f13e71]:
+          - link [ref=f13e72] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/projects/aplikasi-layanan-lapangan
+            - generic [ref=f13e74]: "2024"
+            - generic [ref=f13e75]:
+              - text: Mobile
+              - heading "Aplikasi Layanan Lapangan" [level=3] [ref=f13e76]
+              - paragraph [ref=f13e77]: Aplikasi mobile untuk penjadwalan, dokumentasi, dan pemantauan tim lapangan.
+        - article [ref=f13e78]:
+          - link [ref=f13e79] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/projects/company-profile-manufaktur
+            - generic [ref=f13e81]: "2024"
+            - generic [ref=f13e82]:
+              - text: Website
+              - heading "Company Profile Manufaktur" [level=3] [ref=f13e83]
+              - paragraph [ref=f13e84]: Website korporat multibahasa dengan katalog kapabilitas dan studi kasus.
+        - article [ref=f13e85]:
+          - link [ref=f13e86] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/projects/marketplace-produk-lokal
+            - generic [ref=f13e88]: "2023"
+            - generic [ref=f13e89]:
+              - text: E-Commerce
+              - heading "Marketplace Produk Lokal" [level=3] [ref=f13e90]
+              - paragraph [ref=f13e91]: Marketplace yang membantu produsen lokal menjangkau pembeli di berbagai wilayah.
+    - region "Proyek berikutnya bisa milik Anda" [ref=f13e92]:
+      - generic [ref=f13e94]:
+        - generic [ref=f13e95]: Mari Mulai
+        - heading "Proyek berikutnya bisa milik Anda" [level=2] [ref=f13e97]
+        - paragraph [ref=f13e98]: Mari bangun solusi yang relevan dengan tantangan dan target bisnis Anda.
+        - link "Hubungi Kami Sekarang" [ref=f13e99] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/whatsapp
+  - contentinfo [ref=f13e103]:
+    - generic [ref=f13e104]:
+      - generic [ref=f13e105]:
+        - generic [ref=f13e106]:
+          - link "SELI, kembali ke Beranda" [ref=f13e107] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000
+            - strong [ref=f13e112]: SELI
+          - paragraph [ref=f13e113]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+          - link "selicorp@selicorp.com" [ref=f13e114] [cursor=pointer]:
+            - /url: mailto:selicorp@selicorp.com
+        - navigation "Jelajahi" [ref=f13e119]:
+          - heading "Jelajahi" [level=2] [ref=f13e120]
+          - list [ref=f13e121]:
+            - listitem [ref=f13e122]:
+              - link "Beranda" [ref=f13e123] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000
+            - listitem [ref=f13e124]:
+              - link "Layanan" [ref=f13e125] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services
+            - listitem [ref=f13e126]:
+              - link "Referensi" [ref=f13e127] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/projects
+            - listitem [ref=f13e128]:
+              - link "Tentang Kami" [ref=f13e129] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/about
+            - listitem [ref=f13e130]:
+              - link "Kontak" [ref=f13e131] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/contact
+        - navigation "Layanan Kami" [ref=f13e132]:
+          - heading "Layanan Kami" [level=2] [ref=f13e133]
+          - list [ref=f13e134]:
+            - listitem [ref=f13e135]:
+              - link "Web Programming" [ref=f13e136] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/web-programming
+            - listitem [ref=f13e137]:
+              - link "Software Development" [ref=f13e138] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/software-development
+            - listitem [ref=f13e139]:
+              - link "Company Profile & UMKM" [ref=f13e140] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/company-profile
+            - listitem [ref=f13e141]:
+              - link "Redesain Website" [ref=f13e142] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/redesain-website
+        - generic [ref=f13e143]:
+          - heading "Hubungi Kami" [level=2] [ref=f13e144]
+          - generic [ref=f13e145]:
+            - link "Kontak & kerja sama" [ref=f13e146] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+              - text: Kontak & kerja sama
+              - generic [aria-hidden] [ref=f13e147]: ↗
+            - link "WhatsApp · 1234567890" [ref=f13e148] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/whatsapp
+            - link "Yogyakarta, Indonesia" [ref=f13e149] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=Jln.+Ngadinegaran+MJ+III+No.+144%2C+Mantrijeron%2C+Kota+Yogyakarta%2C+DI+Yogyakarta+55143
+      - generic [ref=f13e150]:
+        - paragraph [ref=f13e151]: © 2026 PT Semanggi Lentera Indonesia. Hak Cipta Dilindungi.
+        - link "Kembali ke atas" [ref=f13e152] [cursor=pointer]:
+          - /url: "#main-content"
+          - text: Kembali ke atas ↑
+  - link "Konsultasi sekarang melalui WhatsApp" [ref=f13e153] [cursor=pointer]:
+    - /url: http://127.0.0.1:8000/whatsapp
+    - generic [ref=f13e157]: Konsultasi Sekarang

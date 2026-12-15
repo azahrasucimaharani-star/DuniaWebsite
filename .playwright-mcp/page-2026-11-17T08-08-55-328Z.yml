@@ -1,0 +1,316 @@
+- generic [active] [ref=e1]:
+  - link "Lewati ke konten utama" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - navigation "Navigasi utama bagian kiri" [ref=e5]:
+        - link "Beranda" [ref=e6] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000
+        - link "Tentang Kami" [ref=e7] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/about
+        - button "Layanan" [ref=e9] [cursor=pointer]
+      - link "SELI, kembali ke Beranda" [ref=e12] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000
+        - strong [ref=e17]: SELI
+      - navigation "Navigasi utama bagian kanan" [ref=e18]:
+        - link "Referensi" [ref=e19] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/projects
+        - link "Blog" [ref=e20] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/blogs
+        - link "Kontak" [ref=e21] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/contact
+        - link "Hubungi Kami" [ref=e22] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/whatsapp
+  - main [ref=e23]:
+    - region "Jasa Pembuatan Website Profesional di Indonesia" [ref=e24]:
+      - generic [ref=e85]:
+        - paragraph [ref=e86]:
+          - generic [aria-hidden] [ref=e87]: ★
+          - text: 5.0 Rating · 50+ Proyek Selesai
+        - heading "Jasa Pembuatan Website Profesional di Indonesia" [level=1] [ref=e88]:
+          - generic [ref=e89]: Jasa Pembuatan Website
+          - generic [ref=e90]:
+            - text: Profesional
+            - emphasis [ref=e91]: di Indonesia
+        - paragraph [ref=e92]: PT Semanggi Lentera Indonesia adalah software house yang menyediakan jasa pembuatan website profesional, aplikasi custom, dan sistem informasi untuk bisnis Anda.
+        - generic [ref=e93]:
+          - link "Konsultasi Gratis" [ref=e95] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/whatsapp
+          - link "Lihat Layanan" [ref=e99] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/services
+            - text: Lihat Layanan
+            - generic [aria-hidden] [ref=e100]: →
+        - generic "Statistik SELI" [ref=e101]:
+          - generic [ref=e102]:
+            - strong [ref=e103]: 0+
+            - generic [ref=e104]: Proyek Selesai
+          - generic [ref=e105]:
+            - strong [ref=e106]: 0+
+            - generic [ref=e107]: Tahun Pengalaman
+          - generic [ref=e108]:
+            - strong [ref=e109]: 0%
+            - generic [ref=e110]: Klien Puas
+        - list "Bidang keahlian" [ref=e111]:
+          - listitem [ref=e112]: Software Dev
+          - listitem [ref=e113]: ·Web Programming
+          - listitem [ref=e114]: ·Solusi Digital Terbaik
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - generic [ref=e118]: Proyek
+          - strong [ref=e119]: 50+
+          - generic [ref=e120]: Berhasil Selesai
+        - generic [ref=e121]:
+          - generic [ref=e122]: SELI / PROJECT
+          - strong [ref=e129]
+        - generic [ref=e133]:
+          - generic [ref=e134]: Rating
+          - strong [ref=e135]: "5.0"
+          - generic [ref=e136]: Klien Puas
+    - region "Layanan Software House untuk Bisnis Anda" [ref=e138]:
+      - generic [ref=e139]:
+        - generic [ref=e140]: Solusi Digital Terbaik
+        - heading "Layanan Software House untuk Bisnis Anda" [level=2] [ref=e142]
+        - paragraph [ref=e143]: Kami membantu bisnis berkembang melalui layanan pembuatan website company profile, aplikasi berbasis web, dan sistem custom sesuai kebutuhan.
+      - region "Layanan SELI" [ref=e144]:
+        - generic [ref=e145]:
+          - article [aria-hidden]:
+            - generic [aria-hidden]:
+              - generic: "01"
+            - generic:
+              - generic: Software Dev
+              - heading [level=3]: Software Development
+              - paragraph: Sistem aplikasi kustom yang dirancang khusus untuk mengotomatisasi dan meningkatkan efisiensi proses bisnis Anda.
+              - link:
+                - /url: http://127.0.0.1:8000/services/detail/software-development
+                - text: Selengkapnya
+                - generic [aria-hidden]: ↗
+          - article "2 dari 7" [ref=e146]:
+            - generic [ref=e148]: "02"
+            - generic [ref=e149]:
+              - generic [ref=e150]:
+                - generic [ref=e151]: Web Programming
+                - strong [ref=e152]: Populer
+              - heading "Web Programming" [level=3] [ref=e153]
+              - paragraph [ref=e154]: Website responsif, cepat, dan modern untuk memperkuat identitas digital dan kredibilitas perusahaan Anda.
+              - link "Selengkapnya" [ref=e155] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/web-programming
+                - text: Selengkapnya
+                - generic [aria-hidden] [ref=e156]: ↗
+          - article [aria-hidden]:
+            - generic [aria-hidden]:
+              - generic: "03"
+            - generic:
+              - generic: Web Programming
+              - heading [level=3]: Company Profile & UMKM
+              - paragraph: Website profesional untuk memperkuat kredibilitas, memperjelas layanan, dan membuka peluang bisnis baru.
+              - link:
+                - /url: http://127.0.0.1:8000/services/detail/company-profile
+                - text: Selengkapnya
+                - generic [aria-hidden]: ↗
+          - article [aria-hidden]:
+            - generic [aria-hidden]:
+              - generic: "04"
+            - generic:
+              - generic: Web Programming
+              - heading [level=3]: Landing Page
+              - paragraph: Halaman kampanye fokus konversi untuk produk, promosi, peluncuran, dan pengumpulan prospek.
+              - link:
+                - /url: http://127.0.0.1:8000/services/detail/landing-page
+                - text: Selengkapnya
+                - generic [aria-hidden]: ↗
+          - article [aria-hidden]:
+            - generic [aria-hidden]:
+              - generic: "05"
+            - generic:
+              - generic: Web Programming
+              - heading [level=3]: Custom Development
+              - paragraph: Aplikasi web khusus yang mengikuti proses, aturan, dan kebutuhan unik organisasi Anda.
+              - link:
+                - /url: http://127.0.0.1:8000/services/detail/custom-development
+                - text: Selengkapnya
+                - generic [aria-hidden]: ↗
+          - article [aria-hidden]:
+            - generic [aria-hidden]:
+              - generic: "06"
+            - generic:
+              - generic: Web Programming
+              - heading [level=3]: Redesain Website
+              - paragraph: Penyegaran visual dan pengalaman pengguna tanpa kehilangan nilai yang sudah dibangun.
+              - link:
+                - /url: http://127.0.0.1:8000/services/detail/redesain-website
+                - text: Selengkapnya
+                - generic [aria-hidden]: ↗
+          - article [aria-hidden]:
+            - generic [aria-hidden]:
+              - generic: "07"
+            - generic:
+              - generic: Web Programming
+              - heading [level=3]: Perbaikan Website
+              - paragraph: Penanganan bug, masalah performa, keamanan, dan kompatibilitas pada website aktif.
+              - link:
+                - /url: http://127.0.0.1:8000/services/detail/perbaikan-website
+                - text: Selengkapnya
+                - generic [aria-hidden]: ↗
+        - generic [ref=e157]:
+          - button "Layanan sebelumnya" [ref=e158] [cursor=pointer]
+          - generic [ref=e161]:
+            - generic [ref=e162]: "02"
+            - generic [ref=e164]: "07"
+          - button "Layanan berikutnya" [ref=e165] [cursor=pointer]
+        - paragraph [ref=e168]
+    - region "Keunggulan Web Developer Kami" [ref=e169]:
+      - generic [ref=e170]:
+        - generic [ref=e171]: Jasa Website SEO Friendly
+        - heading "Keunggulan Web Developer Kami" [level=2] [ref=e173]
+      - generic [ref=e174]:
+        - article [ref=e175]:
+          - generic [ref=e176]: "01"
+          - heading "Pengerjaan Cepat" [level=3] [ref=e181]
+          - paragraph [ref=e182]: Proyek diselesaikan tepat waktu tanpa mengorbankan kualitas hasil akhir.
+        - article [ref=e183]:
+          - generic [ref=e184]: "02"
+          - heading "Kode Berkualitas" [level=3] [ref=e189]
+          - paragraph [ref=e190]: Standar tinggi dalam setiap baris kode untuk performa, keamanan, dan skalabilitas.
+        - article [ref=e191]:
+          - generic [ref=e192]: "03"
+          - heading "Support 24/7" [level=3] [ref=e197]
+          - paragraph [ref=e198]: Tim kami siap membantu kapan saja setelah sistem diluncurkan.
+        - article [ref=e199]:
+          - generic [ref=e200]: "04"
+          - heading "Harga Transparan" [level=3] [ref=e205]
+          - paragraph [ref=e206]: Tidak ada biaya tersembunyi. Semua disampaikan jelas dari awal proyek.
+    - region "Cara Kami Bekerja" [ref=e207]:
+      - generic [ref=e208]:
+        - generic [ref=e209]: Alur Kerja
+        - heading "Cara Kami Bekerja" [level=2] [ref=e211]
+      - list [ref=e212]:
+        - listitem [ref=e213]:
+          - generic [ref=e214]: "01"
+          - generic [ref=e215]:
+            - heading "Konsultasi" [level=3] [ref=e216]
+            - paragraph [ref=e217]: Ceritakan kebutuhan Anda. Kami dengarkan dan analisa dengan seksama.
+        - listitem [ref=e218]:
+          - generic [ref=e219]: "02"
+          - generic [ref=e220]:
+            - heading "Penawaran" [level=3] [ref=e221]
+            - paragraph [ref=e222]: Proposal dan estimasi biaya yang transparan dan kompetitif.
+        - listitem [ref=e223]:
+          - generic [ref=e224]: "03"
+          - generic [ref=e225]:
+            - heading "Pengerjaan" [level=3] [ref=e226]
+            - paragraph [ref=e227]: Tim profesional kami mengerjakan proyek dengan standar kualitas tinggi.
+        - listitem [ref=e228]:
+          - generic [ref=e229]: "04"
+          - generic [ref=e230]:
+            - heading "Peluncuran" [level=3] [ref=e231]
+            - paragraph [ref=e232]: Testing, penyerahan, dan dukungan purna jual yang berkelanjutan.
+    - region "Pertanyaan Seputar Pembuatan Website" [ref=e233]:
+      - generic [ref=e234]:
+        - generic [ref=e235]:
+          - generic [ref=e236]: FAQ & Harga Pembuatan Website
+          - heading "Pertanyaan Seputar Pembuatan Website" [level=2] [ref=e238]
+          - paragraph [ref=e239]: Temukan jawaban atas pertanyaan yang sering diajukan seputar layanan jasa pembuatan website dan aplikasi kami.
+        - link "Tanya Lebih Lanjut" [ref=e240] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/contact
+      - generic [ref=e242]:
+        - article [ref=e243]:
+          - heading [level=3] [ref=e244]:
+            - button "01 Berapa lama proses pembuatan aplikasi?" [expanded] [ref=e245] [cursor=pointer]:
+              - generic [ref=e246]:
+                - generic [ref=e247]: "01"
+                - text: Berapa lama proses pembuatan aplikasi?
+          - paragraph [ref=e251]: Tergantung kompleksitasnya. Website umumnya 2-4 minggu, sedangkan sistem enterprise bisa 1-3 bulan.
+        - article [ref=e252]:
+          - heading [level=3] [ref=e253]:
+            - button "02 Apakah ada biaya tambahan setelah selesai?" [ref=e254] [cursor=pointer]:
+              - generic [ref=e255]:
+                - generic [ref=e256]: "02"
+                - text: Apakah ada biaya tambahan setelah selesai?
+        - article [ref=e259]:
+          - heading [level=3] [ref=e260]:
+            - button "03 Apakah sistem bisa di-custom sepenuhnya?" [ref=e261] [cursor=pointer]:
+              - generic [ref=e262]:
+                - generic [ref=e263]: "03"
+                - text: Apakah sistem bisa di-custom sepenuhnya?
+        - article [ref=e266]:
+          - heading [level=3] [ref=e267]:
+            - button "04 Teknologi apa yang kalian gunakan?" [ref=e268] [cursor=pointer]:
+              - generic [ref=e269]:
+                - generic [ref=e270]: "04"
+                - text: Teknologi apa yang kalian gunakan?
+    - region "Siap Memulai Proyek Anda?" [ref=e273]:
+      - generic [ref=e275]:
+        - generic [ref=e276]: Mari Mulai
+        - heading "Siap Memulai Proyek Anda?" [level=2] [ref=e278]
+        - paragraph [ref=e279]: Konsultasikan kebutuhan IT Anda sekarang, gratis dan tanpa kewajiban.
+        - link "Hubungi Kami Sekarang" [ref=e280] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/whatsapp
+  - contentinfo [ref=e284]:
+    - generic [ref=e286]:
+      - generic [ref=e287]:
+        - link [ref=e288] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000
+          - strong [ref=e293]: SELI
+        - paragraph [ref=e294]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+      - generic [ref=e295]:
+        - generic [ref=e296]:
+          - heading "Navigasi" [level=2] [ref=e297]
+          - list [ref=e298]:
+            - listitem [ref=e299]:
+              - link "Beranda" [ref=e300] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000
+            - listitem [ref=e301]:
+              - link "Tentang Kami" [ref=e302] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/about
+            - listitem [ref=e303]:
+              - link "Layanan" [ref=e304] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services
+            - listitem [ref=e305]:
+              - link "Produk" [ref=e306] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/products
+            - listitem [ref=e307]:
+              - link "Referensi" [ref=e308] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/projects
+            - listitem [ref=e309]:
+              - link "Blog" [ref=e310] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/blogs
+            - listitem [ref=e311]:
+              - link "Kontak" [ref=e312] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/contact
+        - generic [ref=e313]:
+          - heading "Layanan" [level=2] [ref=e314]
+          - list [ref=e315]:
+            - listitem [ref=e316]:
+              - link "Software Development" [ref=e317] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/software-development
+            - listitem [ref=e318]:
+              - link "Web Programming" [ref=e319] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services#section-webprog
+        - generic [ref=e320]:
+          - heading "Kontak" [level=2] [ref=e321]
+          - generic [ref=e322]:
+            - link "Jln. Ngadinegaran MJ III No. 144, Mantrijeron, Kota Yogyakarta, DI Yogyakarta 55143" [ref=e323] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=Jln.+Ngadinegaran+MJ+III+No.+144%2C+Mantrijeron%2C+Kota+Yogyakarta%2C+DI+Yogyakarta+55143
+            - link "1234567890" [ref=e324] [cursor=pointer]:
+              - /url: tel:+1234567890
+            - link "Chat via WhatsApp" [ref=e325] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/whatsapp
+            - link "selicorp@selicorp.com" [ref=e326] [cursor=pointer]:
+              - /url: mailto:selicorp@selicorp.com
+      - generic [ref=e327]:
+        - paragraph [ref=e328]: © 2026 PT Semanggi Lentera Indonesia. Hak Cipta Dilindungi.
+        - link "Kembali ke atas" [ref=e329] [cursor=pointer]:
+          - /url: "#main-content"
+          - text: Kembali ke atas ↑
+  - complementary "Navigasi bagian halaman" [ref=e330]:
+    - link "Ke bagian atas" [ref=e331] [cursor=pointer]:
+      - /url: "#main-content"
+    - link "Ke bagian layanan" [ref=e334] [cursor=pointer]:
+      - /url: "#services"
+    - link "Ke bagian alur kerja" [ref=e337] [cursor=pointer]:
+      - /url: "#process"
+    - link "Ke bagian FAQ" [ref=e340] [cursor=pointer]:
+      - /url: "#faq"
+  - link "Konsultasi sekarang melalui WhatsApp" [ref=e343] [cursor=pointer]:
+    - /url: http://127.0.0.1:8000/whatsapp
+    - generic [ref=e347]: Konsultasi Sekarang

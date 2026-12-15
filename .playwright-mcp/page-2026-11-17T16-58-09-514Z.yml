@@ -1,0 +1,166 @@
+- generic [active] [ref=f31e1]:
+  - link "Lewati ke konten utama" [ref=f31e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f31e3]:
+    - generic [ref=f31e4]:
+      - link "SELI, kembali ke Beranda" [ref=f31e5] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000
+        - strong [ref=f31e10]: SELI
+      - button "Buka menu navigasi" [ref=f31e11] [cursor=pointer]
+  - main [ref=f31e14]:
+    - region "Insight untuk keputusan digital yang lebih jernih." [ref=f31e15]:
+      - generic [ref=f31e16]:
+        - generic [ref=f31e17]:
+          - generic [ref=f31e18]: Blog SELI
+          - heading "Insight untuk keputusan digital yang lebih jernih." [level=1] [ref=f31e20]
+        - paragraph [ref=f31e22]: Catatan praktis tentang teknologi, produk, operasional, dan transformasi bisnis dari tim SELI.
+    - region "Artikel terbaru" [ref=f31e23]:
+      - generic [ref=f31e24]:
+        - heading "Artikel terbaru" [level=2] [ref=f31e25]
+        - group "Filter artikel" [ref=f31e26]:
+          - button "Semua" [pressed] [ref=f31e27] [cursor=pointer]
+          - button "Bisnis Digital" [ref=f31e28] [cursor=pointer]
+          - button "Web Development" [ref=f31e29] [cursor=pointer]
+          - button "Software" [ref=f31e30] [cursor=pointer]
+          - button "Teknologi" [ref=f31e31] [cursor=pointer]
+          - button "SEO" [ref=f31e32] [cursor=pointer]
+          - button "Integrasi" [ref=f31e33] [cursor=pointer]
+      - generic [ref=f31e34]:
+        - article [ref=f31e35]:
+          - link [ref=f31e36] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/blogs/memilih-software-house
+            - generic [ref=f31e38]: "01"
+            - generic [ref=f31e39]:
+              - text: Bisnis Digital · 12 November 2026
+              - heading "Cara Memilih Software House untuk Proyek Bisnis" [level=3] [ref=f31e40]
+              - paragraph [ref=f31e41]: Panduan menilai proses, kemampuan teknis, komunikasi, dan dukungan jangka panjang sebelum memilih partner.
+              - generic [ref=f31e42]:
+                - text: Baca artikel
+                - generic [aria-hidden] [ref=f31e43]: ↗
+        - article [ref=f31e44]:
+          - link [ref=f31e45] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/blogs/website-cepat-meningkatkan-konversi
+            - generic [ref=f31e47]: "02"
+            - generic [ref=f31e48]:
+              - text: Web Development · 4 November 2026
+              - heading "Mengapa Website Cepat Meningkatkan Konversi" [level=3] [ref=f31e49]
+              - paragraph [ref=f31e50]: Kecepatan bukan hanya persoalan teknis—ia menentukan pengalaman, kepercayaan, dan keputusan pengguna.
+              - generic [ref=f31e51]:
+                - text: Baca artikel
+                - generic [aria-hidden] [ref=f31e52]: ↗
+        - article [ref=f31e53]:
+          - link [ref=f31e54] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/blogs/kapan-bisnis-membutuhkan-erp
+            - generic [ref=f31e56]: "03"
+            - generic [ref=f31e57]:
+              - text: Software · 28 Oktober 2026
+              - heading "Kapan Bisnis Mulai Membutuhkan ERP?" [level=3] [ref=f31e58]
+              - paragraph [ref=f31e59]: Kenali tanda ketika spreadsheet dan aplikasi terpisah mulai menghambat pertumbuhan operasional.
+              - generic [ref=f31e60]:
+                - text: Baca artikel
+                - generic [aria-hidden] [ref=f31e61]: ↗
+        - article [ref=f31e62]:
+          - link [ref=f31e63] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/blogs/keamanan-aplikasi-web
+            - generic [ref=f31e65]: "04"
+            - generic [ref=f31e66]:
+              - text: Teknologi · 18 Oktober 2026
+              - heading "Fondasi Keamanan untuk Aplikasi Web Modern" [level=3] [ref=f31e67]
+              - paragraph [ref=f31e68]: Praktik dasar yang membantu melindungi data, akun, dan layanan digital sejak tahap desain.
+              - generic [ref=f31e69]:
+                - text: Baca artikel
+                - generic [aria-hidden] [ref=f31e70]: ↗
+        - article [ref=f31e71]:
+          - link [ref=f31e72] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/blogs/redesain-website-tanpa-kehilangan-seo
+            - generic [ref=f31e74]: "05"
+            - generic [ref=f31e75]:
+              - text: SEO · 7 Oktober 2026
+              - heading "Redesain Website Tanpa Kehilangan SEO" [level=3] [ref=f31e76]
+              - paragraph [ref=f31e77]: Langkah menjaga struktur URL, metadata, dan otoritas halaman selama proses pembaruan website.
+              - generic [ref=f31e78]:
+                - text: Baca artikel
+                - generic [aria-hidden] [ref=f31e79]: ↗
+        - article [ref=f31e80]:
+          - link [ref=f31e81] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/blogs/api-menghubungkan-sistem-bisnis
+            - generic [ref=f31e83]: "06"
+            - generic [ref=f31e84]:
+              - text: Integrasi · 29 September 2026
+              - 'heading "API: Menghubungkan Sistem Bisnis dengan Aman" [level=3] [ref=f31e85]'
+              - paragraph [ref=f31e86]: Memahami peran API dalam mengurangi pekerjaan manual dan menyatukan aliran data.
+              - generic [ref=f31e87]:
+                - text: Baca artikel
+                - generic [aria-hidden] [ref=f31e88]: ↗
+      - navigation "Paginasi artikel" [ref=f31e89]:
+        - generic [ref=f31e90]: Halaman 1
+        - link "Berikutnya →" [ref=f31e91] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/blogs?page=2
+    - region "Punya tantangan digital untuk dibahas?" [ref=f31e92]:
+      - generic [ref=f31e94]:
+        - generic [ref=f31e95]: Mari Mulai
+        - heading "Punya tantangan digital untuk dibahas?" [level=2] [ref=f31e97]
+        - paragraph [ref=f31e98]: Tim kami siap berbagi perspektif dan membantu memetakan langkah berikutnya.
+        - link "Hubungi Kami Sekarang" [ref=f31e99] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/whatsapp
+  - contentinfo [ref=f31e103]:
+    - generic [ref=f31e104]:
+      - generic [ref=f31e105]:
+        - generic [ref=f31e106]:
+          - link "SELI, kembali ke Beranda" [ref=f31e107] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000
+            - strong [ref=f31e112]: SELI
+          - paragraph [ref=f31e113]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+          - link "selicorp@selicorp.com" [ref=f31e114] [cursor=pointer]:
+            - /url: mailto:selicorp@selicorp.com
+        - navigation "Jelajahi" [ref=f31e119]:
+          - heading "Jelajahi" [level=2] [ref=f31e120]
+          - list [ref=f31e121]:
+            - listitem [ref=f31e122]:
+              - link "Beranda" [ref=f31e123] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000
+            - listitem [ref=f31e124]:
+              - link "Layanan" [ref=f31e125] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services
+            - listitem [ref=f31e126]:
+              - link "Referensi" [ref=f31e127] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/projects
+            - listitem [ref=f31e128]:
+              - link "Tentang Kami" [ref=f31e129] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/about
+            - listitem [ref=f31e130]:
+              - link "Kontak" [ref=f31e131] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/contact
+        - navigation "Layanan Kami" [ref=f31e132]:
+          - heading "Layanan Kami" [level=2] [ref=f31e133]
+          - list [ref=f31e134]:
+            - listitem [ref=f31e135]:
+              - link "Web Programming" [ref=f31e136] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/web-programming
+            - listitem [ref=f31e137]:
+              - link "Software Development" [ref=f31e138] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/software-development
+            - listitem [ref=f31e139]:
+              - link "Company Profile & UMKM" [ref=f31e140] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/company-profile
+            - listitem [ref=f31e141]:
+              - link "Redesain Website" [ref=f31e142] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/redesain-website
+        - generic [ref=f31e143]:
+          - heading "Hubungi Kami" [level=2] [ref=f31e144]
+          - generic [ref=f31e145]:
+            - link "Kontak & kerja sama" [ref=f31e146] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+              - text: Kontak & kerja sama
+              - generic [aria-hidden] [ref=f31e147]: ↗
+            - link "WhatsApp · 1234567890" [ref=f31e148] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/whatsapp
+            - link "Yogyakarta, Indonesia" [ref=f31e149] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=Jln.+Ngadinegaran+MJ+III+No.+144%2C+Mantrijeron%2C+Kota+Yogyakarta%2C+DI+Yogyakarta+55143
+      - generic [ref=f31e150]:
+        - paragraph [ref=f31e151]: © 2026 PT Semanggi Lentera Indonesia. Hak Cipta Dilindungi.
+        - link "Kembali ke atas" [ref=f31e152] [cursor=pointer]:
+          - /url: "#main-content"
+          - text: Kembali ke atas ↑
+  - link "Konsultasi sekarang melalui WhatsApp" [ref=f31e153] [cursor=pointer]:
+    - /url: http://127.0.0.1:8000/whatsapp

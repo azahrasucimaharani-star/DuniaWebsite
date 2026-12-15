@@ -1,0 +1,103 @@
+- generic [active] [ref=f2e1]:
+  - link "Lewati ke konten utama" [ref=f2e2] [cursor=pointer]:
+    - /url: "#admin-content"
+  - generic [ref=f2e3]:
+    - complementary [ref=f2e4]:
+      - link "SELI Content desk" [ref=f2e5] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/admin
+        - generic [aria-hidden] [ref=f2e6]: S
+        - generic [ref=f2e7]:
+          - strong [ref=f2e8]: SELI
+          - generic [ref=f2e9]: Content desk
+      - navigation "Navigasi administrator" [ref=f2e10]:
+        - paragraph [ref=f2e11]: Workspace
+        - link "Ringkasan" [ref=f2e12] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/admin
+          - generic [aria-hidden] [ref=f2e13]: "01"
+          - text: Ringkasan
+        - link "Artikel" [ref=f2e14] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/admin/articles
+          - generic [aria-hidden] [ref=f2e15]: "02"
+          - text: Artikel
+        - link "Portofolio" [ref=f2e16] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/admin/portfolios
+          - generic [aria-hidden] [ref=f2e17]: "03"
+          - text: Portofolio
+        - link "Komponen statis" [ref=f2e18] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/admin/settings
+          - generic [aria-hidden] [ref=f2e19]: "04"
+          - text: Komponen statis
+      - generic [ref=f2e20]:
+        - link "Lihat website" [ref=f2e21] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000
+          - text: Lihat website
+          - generic [aria-hidden] [ref=f2e22]: ↗
+        - button "Keluar" [ref=f2e24] [cursor=pointer]
+    - generic [ref=f2e25]:
+      - banner [ref=f2e26]:
+        - generic [ref=f2e27]:
+          - generic [ref=f2e28]: Administrator
+          - strong [ref=f2e29]: Admin Dummy
+        - time [ref=f2e30]: Kamis, 19 November 2026
+      - main [ref=f2e31]:
+        - generic [ref=f2e33]:
+          - paragraph [ref=f2e34]: Artikel / Baru
+          - heading "Tambah artikel" [level=1] [ref=f2e35]
+          - generic [ref=f2e36]: Susun artikel baru dan simpan sebagai draft atau langsung terbitkan.
+        - generic [ref=f2e38]:
+          - region "Konten utama" [ref=f2e39]:
+            - generic [ref=f2e40]:
+              - generic [ref=f2e41]: "01"
+              - generic [ref=f2e42]:
+                - heading "Konten utama" [level=2] [ref=f2e43]
+                - paragraph [ref=f2e44]: Informasi yang akan dibaca pengunjung.
+            - generic [ref=f2e45]:
+              - generic [ref=f2e46]:
+                - generic [ref=f2e47]: Judul artikel
+                - textbox "Judul artikel" [ref=f2e48]
+              - generic [ref=f2e49]:
+                - generic [ref=f2e50]: Slug URL
+                - generic [ref=f2e51]:
+                  - generic [ref=f2e52]: /blogs/
+                  - textbox "Slug URL" [ref=f2e53]
+                - generic [ref=f2e54]: Gunakan huruf kecil, angka, dan tanda hubung.
+              - generic [ref=f2e55]:
+                - generic [ref=f2e56]: Kategori
+                - textbox "Kategori" [ref=f2e57]
+              - generic [ref=f2e58]:
+                - generic [ref=f2e59]: Ringkasan
+                - textbox "Ringkasan" [ref=f2e60]
+                - generic [ref=f2e61]: Maksimal 600 karakter untuk kartu dan metadata.
+              - generic [ref=f2e62]:
+                - generic [ref=f2e63]: Gambar utama
+                - generic [ref=f2e64]:
+                  - generic [ref=f2e65] [cursor=pointer]:
+                    - strong [ref=f2e66]: Pilih gambar
+                    - generic [ref=f2e67]: JPG, PNG, atau WebP · maksimal 5 MB
+                  - button "Gambar utama Pilih gambar JPG, PNG, atau WebP · maksimal 5 MB" [ref=f2e68]
+              - generic [ref=f2e69]:
+                - generic [ref=f2e70]: Teks alternatif gambar
+                - textbox "Teks alternatif gambar" [ref=f2e71]
+                - generic [ref=f2e72]: Jelaskan isi atau fungsi gambar untuk pengguna pembaca layar.
+              - generic [ref=f2e73]:
+                - generic [ref=f2e74]: Isi artikel
+                - textbox "Isi artikel" [ref=f2e75]
+                - generic [ref=f2e76]: Pisahkan paragraf dengan satu baris kosong.
+          - complementary [ref=f2e77]:
+            - region "Publikasi" [ref=f2e78]:
+              - generic [ref=f2e79]:
+                - generic [ref=f2e80]: "02"
+                - generic [ref=f2e81]:
+                  - heading "Publikasi" [level=2] [ref=f2e82]
+                  - paragraph [ref=f2e83]: Atur visibilitas artikel.
+              - generic [ref=f2e84]:
+                - generic [ref=f2e85] [cursor=pointer]:
+                  - checkbox "Terbitkan artikel" [ref=f2e86]
+                  - strong [ref=f2e88]: Terbitkan artikel
+                - generic [ref=f2e89]:
+                  - generic [ref=f2e90]: Tanggal terbit
+                  - textbox "Tanggal terbit" [ref=f2e91]
+            - generic [ref=f2e92]:
+              - link "Batal" [ref=f2e93] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/admin/articles
+              - button "Simpan artikel" [ref=f2e94] [cursor=pointer]

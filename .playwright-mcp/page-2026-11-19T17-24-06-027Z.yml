@@ -1,0 +1,26 @@
+- main [ref=e2]:
+  - region "Kelola konten dengan tenang." [ref=e3]:
+    - link "Kembali ke website SELI" [ref=e4] [cursor=pointer]:
+      - /url: http://127.0.0.1:8000
+      - generic [aria-hidden] [ref=e5]: S
+      - strong [ref=e6]: SELI Content Desk
+    - generic [ref=e7]:
+      - paragraph [ref=e8]: Area administrator
+      - heading "Kelola konten dengan tenang." [level=1] [ref=e9]
+      - generic [ref=e10]: Masuk untuk memperbarui artikel, portofolio, dan komponen statis website.
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - generic [ref=e13]: Email
+        - textbox "Email" [active] [ref=e14]
+      - generic [ref=e15]:
+        - generic [ref=e16]: Kata sandi
+        - textbox "Kata sandi" [ref=e17]
+      - generic [ref=e18] [cursor=pointer]:
+        - checkbox "Ingat saya di perangkat ini" [ref=e19]
+        - generic [ref=e20]: Ingat saya di perangkat ini
+      - button "Masuk ke dashboard" [ref=e21] [cursor=pointer]
+    - link "← Kembali ke website" [ref=e22] [cursor=pointer]:
+      - /url: http://127.0.0.1:8000
+  - complementary "Informasi keamanan" [ref=e23]:
+    - text: 01 / Secure access
+    - paragraph [ref=e24]: Halaman ini hanya menerima akun yang memiliki hak administrator. Percobaan masuk dibatasi untuk melindungi sistem.

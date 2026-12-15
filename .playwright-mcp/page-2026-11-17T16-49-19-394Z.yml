@@ -1,0 +1,175 @@
+- generic [active] [ref=f4e1]:
+  - link "Lewati ke konten utama" [ref=f4e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f4e3]:
+    - generic [ref=f4e4]:
+      - link "SELI, kembali ke Beranda" [ref=f4e5] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000
+        - strong [ref=f4e10]: SELI
+      - navigation "Navigasi utama" [ref=f4e11]:
+        - list [ref=f4e12]:
+          - listitem [ref=f4e13]:
+            - link "Beranda" [ref=f4e14] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000
+          - listitem [ref=f4e15]:
+            - link "Tentang Kami" [ref=f4e16] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/about
+          - listitem [ref=f4e17]:
+            - button "Layanan" [ref=f4e18] [cursor=pointer]
+          - listitem [ref=f4e21]:
+            - link "Referensi" [ref=f4e22] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/projects
+          - listitem [ref=f4e23]:
+            - link "Blog" [ref=f4e24] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/blogs
+          - listitem [ref=f4e25]:
+            - link "Kontak" [ref=f4e26] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+      - link "Hubungi Kami" [ref=f4e27] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/whatsapp
+  - main [ref=f4e31]:
+    - region "Insight untuk keputusan digital yang lebih jernih." [ref=f4e32]:
+      - generic [ref=f4e33]:
+        - generic [ref=f4e34]:
+          - generic [ref=f4e35]: Blog SELI
+          - heading "Insight untuk keputusan digital yang lebih jernih." [level=1] [ref=f4e37]
+        - paragraph [ref=f4e39]: Catatan praktis tentang teknologi, produk, operasional, dan transformasi bisnis dari tim SELI.
+    - region "Artikel terbaru" [ref=f4e40]:
+      - generic [ref=f4e41]:
+        - heading "Artikel terbaru" [level=2] [ref=f4e42]
+        - group "Filter artikel" [ref=f4e43]:
+          - button "Semua" [pressed] [ref=f4e44] [cursor=pointer]
+          - button "Bisnis Digital" [ref=f4e45] [cursor=pointer]
+          - button "Web Development" [ref=f4e46] [cursor=pointer]
+          - button "Software" [ref=f4e47] [cursor=pointer]
+          - button "Teknologi" [ref=f4e48] [cursor=pointer]
+          - button "SEO" [ref=f4e49] [cursor=pointer]
+          - button "Integrasi" [ref=f4e50] [cursor=pointer]
+      - generic [ref=f4e51]:
+        - article [ref=f4e52]:
+          - link "Bisnis Digital · 12 November 2026 Cara Memilih Software House untuk Proyek Bisnis Panduan menilai proses, kemampuan teknis, komunikasi, dan dukungan jangka panjang sebelum memilih partner. Baca artikel" [ref=f4e53] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/blogs/memilih-software-house
+            - generic [ref=f4e55]: "01"
+            - generic [ref=f4e56]:
+              - text: Bisnis Digital · 12 November 2026
+              - heading "Cara Memilih Software House untuk Proyek Bisnis" [level=3] [ref=f4e57]
+              - paragraph [ref=f4e58]: Panduan menilai proses, kemampuan teknis, komunikasi, dan dukungan jangka panjang sebelum memilih partner.
+              - generic [ref=f4e59]: Baca artikel ↗
+        - article [ref=f4e60]:
+          - link "Web Development · 4 November 2026 Mengapa Website Cepat Meningkatkan Konversi Kecepatan bukan hanya persoalan teknis—ia menentukan pengalaman, kepercayaan, dan keputusan pengguna. Baca artikel" [ref=f4e61] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/blogs/website-cepat-meningkatkan-konversi
+            - generic [ref=f4e63]: "02"
+            - generic [ref=f4e64]:
+              - text: Web Development · 4 November 2026
+              - heading "Mengapa Website Cepat Meningkatkan Konversi" [level=3] [ref=f4e65]
+              - paragraph [ref=f4e66]: Kecepatan bukan hanya persoalan teknis—ia menentukan pengalaman, kepercayaan, dan keputusan pengguna.
+              - generic [ref=f4e67]: Baca artikel ↗
+        - article [ref=f4e68]:
+          - link "Software · 28 Oktober 2026 Kapan Bisnis Mulai Membutuhkan ERP? Kenali tanda ketika spreadsheet dan aplikasi terpisah mulai menghambat pertumbuhan operasional. Baca artikel" [ref=f4e69] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/blogs/kapan-bisnis-membutuhkan-erp
+            - generic [ref=f4e71]: "03"
+            - generic [ref=f4e72]:
+              - text: Software · 28 Oktober 2026
+              - heading "Kapan Bisnis Mulai Membutuhkan ERP?" [level=3] [ref=f4e73]
+              - paragraph [ref=f4e74]: Kenali tanda ketika spreadsheet dan aplikasi terpisah mulai menghambat pertumbuhan operasional.
+              - generic [ref=f4e75]: Baca artikel ↗
+        - article [ref=f4e76]:
+          - link "Teknologi · 18 Oktober 2026 Fondasi Keamanan untuk Aplikasi Web Modern Praktik dasar yang membantu melindungi data, akun, dan layanan digital sejak tahap desain. Baca artikel" [ref=f4e77] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/blogs/keamanan-aplikasi-web
+            - generic [ref=f4e79]: "04"
+            - generic [ref=f4e80]:
+              - text: Teknologi · 18 Oktober 2026
+              - heading "Fondasi Keamanan untuk Aplikasi Web Modern" [level=3] [ref=f4e81]
+              - paragraph [ref=f4e82]: Praktik dasar yang membantu melindungi data, akun, dan layanan digital sejak tahap desain.
+              - generic [ref=f4e83]: Baca artikel ↗
+        - article [ref=f4e84]:
+          - link "SEO · 7 Oktober 2026 Redesain Website Tanpa Kehilangan SEO Langkah menjaga struktur URL, metadata, dan otoritas halaman selama proses pembaruan website. Baca artikel" [ref=f4e85] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/blogs/redesain-website-tanpa-kehilangan-seo
+            - generic [ref=f4e87]: "05"
+            - generic [ref=f4e88]:
+              - text: SEO · 7 Oktober 2026
+              - heading "Redesain Website Tanpa Kehilangan SEO" [level=3] [ref=f4e89]
+              - paragraph [ref=f4e90]: Langkah menjaga struktur URL, metadata, dan otoritas halaman selama proses pembaruan website.
+              - generic [ref=f4e91]: Baca artikel ↗
+        - article [ref=f4e92]:
+          - 'link "Integrasi · 29 September 2026 API: Menghubungkan Sistem Bisnis dengan Aman Memahami peran API dalam mengurangi pekerjaan manual dan menyatukan aliran data. Baca artikel" [ref=f4e93] [cursor=pointer]':
+            - /url: http://127.0.0.1:8000/blogs/api-menghubungkan-sistem-bisnis
+            - generic [ref=f4e95]: "06"
+            - generic [ref=f4e96]:
+              - text: Integrasi · 29 September 2026
+              - 'heading "API: Menghubungkan Sistem Bisnis dengan Aman" [level=3] [ref=f4e97]'
+              - paragraph [ref=f4e98]: Memahami peran API dalam mengurangi pekerjaan manual dan menyatukan aliran data.
+              - generic [ref=f4e99]: Baca artikel ↗
+      - navigation "Paginasi artikel" [ref=f4e100]:
+        - generic [ref=f4e101]: Halaman 1
+        - link "Berikutnya →" [ref=f4e102] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/blogs?page=2
+    - region "Punya tantangan digital untuk dibahas?" [ref=f4e103]:
+      - generic [ref=f4e105]:
+        - generic [ref=f4e106]: Mari Mulai
+        - heading "Punya tantangan digital untuk dibahas?" [level=2] [ref=f4e108]
+        - paragraph [ref=f4e109]: Tim kami siap berbagi perspektif dan membantu memetakan langkah berikutnya.
+        - link "Hubungi Kami Sekarang" [ref=f4e110] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/whatsapp
+  - contentinfo [ref=f4e114]:
+    - generic [ref=f4e115]:
+      - generic [ref=f4e116]:
+        - generic [ref=f4e117]:
+          - link "SELI, kembali ke Beranda" [ref=f4e118] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000
+            - strong [ref=f4e123]: SELI
+          - paragraph [ref=f4e124]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+          - link "selicorp@selicorp.com" [ref=f4e125] [cursor=pointer]:
+            - /url: mailto:selicorp@selicorp.com
+        - navigation "Jelajahi" [ref=f4e130]:
+          - heading "Jelajahi" [level=2] [ref=f4e131]
+          - list [ref=f4e132]:
+            - listitem [ref=f4e133]:
+              - link "Beranda" [ref=f4e134] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000
+            - listitem [ref=f4e135]:
+              - link "Layanan" [ref=f4e136] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services
+            - listitem [ref=f4e137]:
+              - link "Referensi" [ref=f4e138] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/projects
+            - listitem [ref=f4e139]:
+              - link "Tentang Kami" [ref=f4e140] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/about
+            - listitem [ref=f4e141]:
+              - link "Kontak" [ref=f4e142] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/contact
+        - navigation "Layanan Kami" [ref=f4e143]:
+          - heading "Layanan Kami" [level=2] [ref=f4e144]
+          - list [ref=f4e145]:
+            - listitem [ref=f4e146]:
+              - link "Web Programming" [ref=f4e147] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/web-programming
+            - listitem [ref=f4e148]:
+              - link "Software Development" [ref=f4e149] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/software-development
+            - listitem [ref=f4e150]:
+              - link "Company Profile & UMKM" [ref=f4e151] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/company-profile
+            - listitem [ref=f4e152]:
+              - link "Redesain Website" [ref=f4e153] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/redesain-website
+        - generic [ref=f4e154]:
+          - heading "Hubungi Kami" [level=2] [ref=f4e155]
+          - generic [ref=f4e156]:
+            - link "Kontak & kerja sama" [ref=f4e157] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+              - text: Kontak & kerja sama
+              - generic [aria-hidden] [ref=f4e158]: ↗
+            - link "WhatsApp · 1234567890" [ref=f4e159] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/whatsapp
+            - link "Yogyakarta, Indonesia" [ref=f4e160] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=Jln.+Ngadinegaran+MJ+III+No.+144%2C+Mantrijeron%2C+Kota+Yogyakarta%2C+DI+Yogyakarta+55143
+      - generic [ref=f4e161]:
+        - paragraph [ref=f4e162]: © 2026 PT Semanggi Lentera Indonesia. Hak Cipta Dilindungi.
+        - link "Kembali ke atas" [ref=f4e163] [cursor=pointer]:
+          - /url: "#main-content"
+          - text: Kembali ke atas ↑
+  - link "Konsultasi sekarang melalui WhatsApp" [ref=f4e164] [cursor=pointer]:
+    - /url: http://127.0.0.1:8000/whatsapp
+    - generic [ref=f4e168]: Konsultasi Sekarang

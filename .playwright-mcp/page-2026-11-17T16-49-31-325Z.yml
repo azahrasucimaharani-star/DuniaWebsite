@@ -1,0 +1,169 @@
+- generic [active] [ref=f7e1]:
+  - link "Lewati ke konten utama" [ref=f7e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f7e3]:
+    - generic [ref=f7e4]:
+      - link "SELI, kembali ke Beranda" [ref=f7e5] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000
+        - strong [ref=f7e10]: SELI
+      - navigation "Navigasi utama" [ref=f7e11]:
+        - list [ref=f7e12]:
+          - listitem [ref=f7e13]:
+            - link "Beranda" [ref=f7e14] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000
+          - listitem [ref=f7e15]:
+            - link "Tentang Kami" [ref=f7e16] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/about
+          - listitem [ref=f7e17]:
+            - button "Layanan" [ref=f7e18] [cursor=pointer]
+          - listitem [ref=f7e21]:
+            - link "Referensi" [ref=f7e22] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/projects
+          - listitem [ref=f7e23]:
+            - link "Blog" [ref=f7e24] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/blogs
+          - listitem [ref=f7e25]:
+            - link "Kontak" [ref=f7e26] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+      - link "Hubungi Kami" [ref=f7e27] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/whatsapp
+  - main [ref=f7e31]:
+    - region "Company Profile & UMKM" [ref=f7e32]:
+      - generic [ref=f7e33]:
+        - generic [ref=f7e34]:
+          - generic [ref=f7e35]: Web Programming
+          - heading "Company Profile & UMKM" [level=1] [ref=f7e37]
+          - paragraph [ref=f7e38]: Website profesional untuk memperkuat kredibilitas, memperjelas layanan, dan membuka peluang bisnis baru.
+          - link "Diskusikan Kebutuhan" [ref=f7e39] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/whatsapp
+        - generic [aria-hidden] [ref=f7e43]: EFDE
+    - region "Dibangun mengikuti cara bisnis Anda bekerja." [ref=f7e44]:
+      - generic [ref=f7e45]: 01 / Gambaran
+      - generic [ref=f7e46]:
+        - heading "Dibangun mengikuti cara bisnis Anda bekerja." [level=2] [ref=f7e47]
+        - paragraph [ref=f7e48]: Bangun kesan pertama yang kuat melalui website cepat, responsif, mudah dikelola, dan siap ditemukan mesin pencari.
+    - region "Fondasi yang siap digunakan dan dikembangkan" [ref=f7e49]:
+      - generic [ref=f7e50]:
+        - generic [ref=f7e51]: Yang Anda Dapatkan
+        - heading "Fondasi yang siap digunakan dan dikembangkan" [level=2] [ref=f7e53]
+      - generic [ref=f7e54]:
+        - article [ref=f7e55]:
+          - text: "01"
+          - heading "Desain sesuai identitas brand" [level=3] [ref=f7e56]
+          - paragraph [ref=f7e57]: Dirancang dengan standar kualitas, keamanan, dan kemudahan penggunaan yang konsisten.
+        - article [ref=f7e58]:
+          - text: "02"
+          - heading "SEO teknis dasar" [level=3] [ref=f7e59]
+          - paragraph [ref=f7e60]: Dirancang dengan standar kualitas, keamanan, dan kemudahan penggunaan yang konsisten.
+        - article [ref=f7e61]:
+          - text: "03"
+          - heading "CMS mudah digunakan" [level=3] [ref=f7e62]
+          - paragraph [ref=f7e63]: Dirancang dengan standar kualitas, keamanan, dan kemudahan penggunaan yang konsisten.
+        - article [ref=f7e64]:
+          - text: "04"
+          - heading "Responsif di semua perangkat" [level=3] [ref=f7e65]
+          - paragraph [ref=f7e66]: Dirancang dengan standar kualitas, keamanan, dan kemudahan penggunaan yang konsisten.
+    - region "Terukur dari awal hingga rilis" [ref=f7e67]:
+      - generic [ref=f7e68]:
+        - generic [ref=f7e69]: Proses
+        - heading "Terukur dari awal hingga rilis" [level=2] [ref=f7e71]
+      - list [ref=f7e72]:
+        - listitem [ref=f7e73]:
+          - text: "01"
+          - heading "Discovery & pemetaan kebutuhan" [level=3] [ref=f7e74]
+        - listitem [ref=f7e75]:
+          - text: "02"
+          - heading "Desain solusi & prototipe" [level=3] [ref=f7e76]
+        - listitem [ref=f7e77]:
+          - text: "03"
+          - heading "Pengembangan & pengujian" [level=3] [ref=f7e78]
+        - listitem [ref=f7e79]:
+          - text: "04"
+          - heading "Peluncuran & pendampingan" [level=3] [ref=f7e80]
+    - region "Sebelum proyek dimulai" [ref=f7e81]:
+      - generic [ref=f7e82]:
+        - generic [ref=f7e83]: FAQ Layanan
+        - heading "Sebelum proyek dimulai" [level=2] [ref=f7e85]
+      - generic [ref=f7e86]:
+        - article [ref=f7e87]:
+          - heading [level=3] [ref=f7e88]:
+            - button "01 Apakah ruang lingkup dapat disesuaikan?" [expanded] [ref=f7e89] [cursor=pointer]:
+              - generic [ref=f7e90]:
+                - generic [ref=f7e91]: "01"
+                - text: Apakah ruang lingkup dapat disesuaikan?
+          - paragraph [ref=f7e95]: Ya. Kami menyusun ruang lingkup berdasarkan prioritas, target, anggaran, dan kesiapan tim Anda.
+        - article [ref=f7e96]:
+          - heading [level=3] [ref=f7e97]:
+            - button "02 Apakah tersedia dukungan setelah rilis?" [ref=f7e98] [cursor=pointer]:
+              - generic [ref=f7e99]:
+                - generic [ref=f7e100]: "02"
+                - text: Apakah tersedia dukungan setelah rilis?
+    - region "Punya kebutuhan yang spesifik?" [ref=f7e103]:
+      - generic [ref=f7e105]:
+        - generic [ref=f7e106]: Mari Mulai
+        - heading "Punya kebutuhan yang spesifik?" [level=2] [ref=f7e108]
+        - paragraph [ref=f7e109]: Mari petakan kebutuhan, risiko, dan langkah pengembangan yang paling efisien.
+        - link "Hubungi Kami Sekarang" [ref=f7e110] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/whatsapp
+  - contentinfo [ref=f7e114]:
+    - generic [ref=f7e115]:
+      - generic [ref=f7e116]:
+        - generic [ref=f7e117]:
+          - link "SELI, kembali ke Beranda" [ref=f7e118] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000
+            - strong [ref=f7e123]: SELI
+          - paragraph [ref=f7e124]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+          - link "selicorp@selicorp.com" [ref=f7e125] [cursor=pointer]:
+            - /url: mailto:selicorp@selicorp.com
+        - navigation "Jelajahi" [ref=f7e130]:
+          - heading "Jelajahi" [level=2] [ref=f7e131]
+          - list [ref=f7e132]:
+            - listitem [ref=f7e133]:
+              - link "Beranda" [ref=f7e134] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000
+            - listitem [ref=f7e135]:
+              - link "Layanan" [ref=f7e136] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services
+            - listitem [ref=f7e137]:
+              - link "Referensi" [ref=f7e138] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/projects
+            - listitem [ref=f7e139]:
+              - link "Tentang Kami" [ref=f7e140] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/about
+            - listitem [ref=f7e141]:
+              - link "Kontak" [ref=f7e142] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/contact
+        - navigation "Layanan Kami" [ref=f7e143]:
+          - heading "Layanan Kami" [level=2] [ref=f7e144]
+          - list [ref=f7e145]:
+            - listitem [ref=f7e146]:
+              - link "Web Programming" [ref=f7e147] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/web-programming
+            - listitem [ref=f7e148]:
+              - link "Software Development" [ref=f7e149] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/software-development
+            - listitem [ref=f7e150]:
+              - link "Company Profile & UMKM" [ref=f7e151] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/company-profile
+            - listitem [ref=f7e152]:
+              - link "Redesain Website" [ref=f7e153] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/redesain-website
+        - generic [ref=f7e154]:
+          - heading "Hubungi Kami" [level=2] [ref=f7e155]
+          - generic [ref=f7e156]:
+            - link "Kontak & kerja sama" [ref=f7e157] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+              - text: Kontak & kerja sama
+              - generic [aria-hidden] [ref=f7e158]: ↗
+            - link "WhatsApp · 1234567890" [ref=f7e159] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/whatsapp
+            - link "Yogyakarta, Indonesia" [ref=f7e160] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=Jln.+Ngadinegaran+MJ+III+No.+144%2C+Mantrijeron%2C+Kota+Yogyakarta%2C+DI+Yogyakarta+55143
+      - generic [ref=f7e161]:
+        - paragraph [ref=f7e162]: © 2026 PT Semanggi Lentera Indonesia. Hak Cipta Dilindungi.
+        - link "Kembali ke atas" [ref=f7e163] [cursor=pointer]:
+          - /url: "#main-content"
+          - text: Kembali ke atas ↑
+  - link "Konsultasi sekarang melalui WhatsApp" [ref=f7e164] [cursor=pointer]:
+    - /url: http://127.0.0.1:8000/whatsapp
+    - generic [ref=f7e168]: Konsultasi Sekarang

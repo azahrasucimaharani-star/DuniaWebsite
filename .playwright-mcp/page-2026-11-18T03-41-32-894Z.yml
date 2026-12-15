@@ -1,0 +1,210 @@
+- generic [active] [ref=f1e1]:
+  - link "Lewati ke konten utama" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - link "SELI, kembali ke Beranda" [ref=f1e5] [cursor=pointer]:
+        - /url: http://localhost:8000
+        - strong [ref=f1e10]: SELI
+      - navigation "Navigasi utama" [ref=f1e11]:
+        - list [ref=f1e12]:
+          - listitem [ref=f1e13]:
+            - link "Beranda" [ref=f1e14] [cursor=pointer]:
+              - /url: http://localhost:8000
+          - listitem [ref=f1e15]:
+            - link "Tentang Kami" [ref=f1e16] [cursor=pointer]:
+              - /url: http://localhost:8000/about
+          - listitem [ref=f1e17]:
+            - button "Layanan" [ref=f1e18] [cursor=pointer]
+          - listitem [ref=f1e21]:
+            - link "Referensi" [ref=f1e22] [cursor=pointer]:
+              - /url: http://localhost:8000/projects
+          - listitem [ref=f1e23]:
+            - link "Blog" [ref=f1e24] [cursor=pointer]:
+              - /url: http://localhost:8000/blogs
+          - listitem [ref=f1e25]:
+            - link "Kontak" [ref=f1e26] [cursor=pointer]:
+              - /url: http://localhost:8000/contact
+      - link "Hubungi Kami" [ref=f1e27] [cursor=pointer]:
+        - /url: http://localhost:8000/whatsapp
+  - main [ref=f1e29]:
+    - region "Kami membangun solusi digital untuk bisnis Anda." [ref=f1e30]:
+      - generic [ref=f1e31]:
+        - generic [ref=f1e32]:
+          - generic [ref=f1e33]: Software House · Yogyakarta
+          - heading "Kami membangun solusi digital untuk bisnis Anda." [level=1] [ref=f1e34]
+        - generic [ref=f1e35]:
+          - paragraph [ref=f1e36]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+          - generic [ref=f1e37]:
+            - link "Lihat Layanan" [ref=f1e38] [cursor=pointer]:
+              - /url: http://localhost:8000/services
+            - link "Hubungi Kami" [ref=f1e40] [cursor=pointer]:
+              - /url: http://localhost:8000/contact
+          - generic "Statistik SELI" [ref=f1e42]:
+            - generic [ref=f1e43]:
+              - strong [ref=f1e44]: 50+
+              - generic [ref=f1e45]: Proyek selesai
+            - generic [ref=f1e46]:
+              - strong [ref=f1e47]: 3+
+              - generic [ref=f1e48]: Tahun pengalaman
+            - generic [ref=f1e49]:
+              - strong [ref=f1e50]: 100%
+              - generic [ref=f1e51]: Klien puas
+    - region "Partner transformasi digital, bukan sekadar vendor." [ref=f1e52]:
+      - generic [ref=f1e53]:
+        - text: 01 / Profil
+        - heading "Partner transformasi digital, bukan sekadar vendor." [level=2] [ref=f1e54]
+        - paragraph [ref=f1e55]: PT Semanggi Lentera Indonesia menyederhanakan tantangan bisnis menjadi pengalaman digital yang cepat, aman, dan mudah dikembangkan. Kami bekerja dekat dengan klien sejak pemetaan kebutuhan hingga dukungan setelah peluncuran.
+      - generic [ref=f1e56]:
+        - text: 02 / Cara Kerja
+        - list [ref=f1e57]:
+          - listitem [ref=f1e58]:
+            - generic [ref=f1e59]: "01"
+            - strong [ref=f1e60]: Memahami konteks sebelum memilih teknologi.
+          - listitem [ref=f1e61]:
+            - generic [ref=f1e62]: "02"
+            - strong [ref=f1e63]: Menjaga kualitas engineering dan komunikasi.
+          - listitem [ref=f1e64]:
+            - generic [ref=f1e65]: "03"
+            - strong [ref=f1e66]: Mendampingi sistem untuk tumbuh jangka panjang.
+    - region "Visi dan misi" [ref=f1e67]:
+      - generic [ref=f1e68]:
+        - generic [ref=f1e69]: Arah Kami
+        - heading "Visi dan misi" [level=2] [ref=f1e70]
+      - generic [ref=f1e71]:
+        - article [ref=f1e72]:
+          - text: Visi
+          - heading "Menjadi lentera bagi transformasi digital Indonesia." [level=3] [ref=f1e73]
+          - paragraph [ref=f1e74]: Membantu lebih banyak bisnis memanfaatkan teknologi yang relevan, inklusif, dan berkelanjutan.
+        - article [ref=f1e75]:
+          - text: Misi
+          - heading "Membangun dengan empati, ketelitian, dan dampak nyata." [level=3] [ref=f1e76]
+          - list [ref=f1e77]:
+            - listitem [ref=f1e78]: Memahami konteks bisnis sebelum memilih teknologi.
+            - listitem [ref=f1e79]: Menjaga kualitas engineering dan komunikasi.
+            - listitem [ref=f1e80]: Mendampingi pertumbuhan sistem dalam jangka panjang.
+    - region "Satu tim, banyak sudut pandang" [ref=f1e81]:
+      - generic [ref=f1e82]:
+        - generic [ref=f1e83]: Tim Multidisiplin
+        - heading "Satu tim, banyak sudut pandang" [level=2] [ref=f1e84]
+        - paragraph [ref=f1e85]: Strategist, designer, engineer, dan quality assurance bekerja dalam satu alur yang terbuka.
+      - list "Disiplin dalam tim SELI" [ref=f1e86]:
+        - listitem [ref=f1e87]: Strategy
+        - listitem [ref=f1e88]: UX Design
+        - listitem [ref=f1e89]: SELI
+        - listitem [ref=f1e90]: Engineering
+        - listitem [ref=f1e91]: Quality
+    - region "Teknologi Yang Kami Gunakan" [ref=f1e92]:
+      - heading "Teknologi Yang Kami Gunakan" [level=2] [ref=f1e94]
+      - generic "Teknologi yang digunakan SELI" [ref=f1e96]:
+        - generic [ref=f1e97]:
+          - list [ref=f1e98]:
+            - listitem [ref=f1e99]:
+              - generic [ref=f1e101]: Laravel
+            - listitem [ref=f1e102]:
+              - generic [ref=f1e104]: React
+            - listitem [ref=f1e105]:
+              - generic [ref=f1e107]: Vue.js
+            - listitem [ref=f1e108]:
+              - generic [ref=f1e110]: Node.js
+            - listitem [ref=f1e111]:
+              - generic [ref=f1e113]: Python
+            - listitem [ref=f1e114]:
+              - generic [ref=f1e116]: PHP
+            - listitem [ref=f1e117]:
+              - generic [ref=f1e119]: JavaScript
+            - listitem [ref=f1e120]:
+              - generic [ref=f1e122]: AWS
+            - listitem [ref=f1e123]:
+              - generic [ref=f1e125]: Docker
+            - listitem [ref=f1e126]:
+              - generic [ref=f1e128]: GitHub
+          - list [aria-hidden] [ref=f1e129]:
+            - listitem [ref=f1e130]:
+              - generic [ref=f1e132]: Laravel
+            - listitem [ref=f1e133]:
+              - generic [ref=f1e135]: React
+            - listitem [ref=f1e136]:
+              - generic [ref=f1e138]: Vue.js
+            - listitem [ref=f1e139]:
+              - generic [ref=f1e141]: Node.js
+            - listitem [ref=f1e142]:
+              - generic [ref=f1e144]: Python
+            - listitem [ref=f1e145]:
+              - generic [ref=f1e147]: PHP
+            - listitem [ref=f1e148]:
+              - generic [ref=f1e150]: JavaScript
+            - listitem [ref=f1e151]:
+              - generic [ref=f1e153]: AWS
+            - listitem [ref=f1e154]:
+              - generic [ref=f1e156]: Docker
+            - listitem [ref=f1e157]:
+              - generic [ref=f1e159]: GitHub
+    - region "Mari tumbuh bersama SELI" [ref=f1e160]:
+      - generic [ref=f1e162]:
+        - generic [ref=f1e163]: Mari Mulai
+        - heading "Mari tumbuh bersama SELI" [level=2] [ref=f1e164]
+        - paragraph [ref=f1e165]: Ceritakan arah bisnis Anda dan temukan langkah digital yang paling masuk akal.
+        - link "Hubungi Kami Sekarang" [ref=f1e166] [cursor=pointer]:
+          - /url: http://localhost:8000/whatsapp
+  - contentinfo [ref=f1e168]:
+    - generic [ref=f1e169]:
+      - generic [ref=f1e170]:
+        - generic [ref=f1e171]:
+          - link "SELI, kembali ke Beranda" [ref=f1e172] [cursor=pointer]:
+            - /url: http://localhost:8000
+            - strong [ref=f1e177]: SELI
+          - paragraph [ref=f1e178]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+          - link "selicorp@selicorp.com" [ref=f1e179] [cursor=pointer]:
+            - /url: mailto:selicorp@selicorp.com
+        - navigation "Jelajahi" [ref=f1e184]:
+          - heading "Jelajahi" [level=2] [ref=f1e185]
+          - list [ref=f1e186]:
+            - listitem [ref=f1e187]:
+              - link "Beranda" [ref=f1e188] [cursor=pointer]:
+                - /url: http://localhost:8000
+            - listitem [ref=f1e189]:
+              - link "Layanan" [ref=f1e190] [cursor=pointer]:
+                - /url: http://localhost:8000/services
+            - listitem [ref=f1e191]:
+              - link "Referensi" [ref=f1e192] [cursor=pointer]:
+                - /url: http://localhost:8000/projects
+            - listitem [ref=f1e193]:
+              - link "Tentang Kami" [ref=f1e194] [cursor=pointer]:
+                - /url: http://localhost:8000/about
+            - listitem [ref=f1e195]:
+              - link "Kontak" [ref=f1e196] [cursor=pointer]:
+                - /url: http://localhost:8000/contact
+        - navigation "Layanan Kami" [ref=f1e197]:
+          - heading "Layanan Kami" [level=2] [ref=f1e198]
+          - list [ref=f1e199]:
+            - listitem [ref=f1e200]:
+              - link "Web Programming" [ref=f1e201] [cursor=pointer]:
+                - /url: http://localhost:8000/services/detail/web-programming
+            - listitem [ref=f1e202]:
+              - link "Software Development" [ref=f1e203] [cursor=pointer]:
+                - /url: http://localhost:8000/services/detail/software-development
+            - listitem [ref=f1e204]:
+              - link "Company Profile & UMKM" [ref=f1e205] [cursor=pointer]:
+                - /url: http://localhost:8000/services/detail/company-profile
+            - listitem [ref=f1e206]:
+              - link "Redesain Website" [ref=f1e207] [cursor=pointer]:
+                - /url: http://localhost:8000/services/detail/redesain-website
+        - generic [ref=f1e208]:
+          - heading "Hubungi Kami" [level=2] [ref=f1e209]
+          - generic [ref=f1e210]:
+            - link "Kontak dan kerja sama" [ref=f1e211] [cursor=pointer]:
+              - /url: http://localhost:8000/contact
+            - link "WhatsApp 1234567890" [ref=f1e212] [cursor=pointer]:
+              - /url: http://localhost:8000/whatsapp
+              - text: WhatsApp1234567890
+            - link "Yogyakarta, Indonesia" [ref=f1e213] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=Jln.+Ngadinegaran+MJ+III+No.+144%2C+Mantrijeron%2C+Kota+Yogyakarta%2C+DI+Yogyakarta+55143
+      - generic [ref=f1e214]:
+        - paragraph [ref=f1e215]: © 2026 PT Semanggi Lentera Indonesia. Hak Cipta Dilindungi.
+        - link "Kembali ke atas" [ref=f1e216] [cursor=pointer]:
+          - /url: "#main-content"
+          - text: Kembali ke atas ↑
+  - link "Konsultasi sekarang melalui WhatsApp" [ref=f1e217] [cursor=pointer]:
+    - /url: http://localhost:8000/whatsapp
+    - generic [ref=f1e221]: Konsultasi Sekarang

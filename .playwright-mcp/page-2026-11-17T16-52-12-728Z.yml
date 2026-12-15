@@ -1,0 +1,106 @@
+- generic [active] [ref=f18e1]:
+  - link "Lewati ke konten utama" [ref=f18e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f18e3]:
+    - generic [ref=f18e4]:
+      - link "SELI, kembali ke Beranda" [ref=f18e5] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000
+        - strong [ref=f18e10]: SELI
+      - button "Buka menu navigasi" [ref=f18e11] [cursor=pointer]
+  - main [ref=f18e14]:
+    - region "Produk modular untuk pertumbuhan nyata." [ref=f18e15]:
+      - generic [ref=f18e16]:
+        - generic [ref=f18e17]:
+          - generic [ref=f18e18]: Produk SELI
+          - heading "Produk modular untuk pertumbuhan nyata." [level=1] [ref=f18e20]
+        - paragraph [ref=f18e22]: Fondasi siap pakai yang dapat dikonfigurasi dan dikembangkan mengikuti karakter organisasi Anda.
+    - region "Daftar produk" [ref=f18e23]:
+      - article [ref=f18e24]:
+        - generic [ref=f18e26]: "01"
+        - generic [ref=f18e28]: Business Suite
+        - heading "SeliDesk" [level=2] [ref=f18e30]
+        - paragraph [ref=f18e31]: Pusat operasional untuk mengelola pelanggan, pekerjaan, dan laporan bisnis dalam satu ruang kerja.
+        - link "Minta Demo" [ref=f18e32] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/contact
+      - article [ref=f18e34]:
+        - generic [ref=f18e36]: "02"
+        - generic [ref=f18e38]: Learning Platform
+        - heading "SeliLearn" [level=2] [ref=f18e40]
+        - paragraph [ref=f18e41]: Platform pembelajaran fleksibel untuk institusi, pelatihan internal, dan komunitas.
+        - link "Minta Demo" [ref=f18e42] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/contact
+      - article [ref=f18e44]:
+        - generic [ref=f18e46]: "03"
+        - generic [ref=f18e48]: Commerce Engine
+        - heading "SeliCommerce" [level=2] [ref=f18e50]
+        - paragraph [ref=f18e51]: Fondasi e-commerce modular dengan katalog, transaksi, promosi, dan integrasi logistik.
+        - link "Minta Demo" [ref=f18e52] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/contact
+    - region "Butuh produk dengan konfigurasi khusus?" [ref=f18e54]:
+      - generic [ref=f18e56]:
+        - generic [ref=f18e57]: Mari Mulai
+        - heading "Butuh produk dengan konfigurasi khusus?" [level=2] [ref=f18e59]
+        - paragraph [ref=f18e60]: Kami dapat menyesuaikan modul, alur, hak akses, dan integrasi untuk kebutuhan Anda.
+        - link "Hubungi Kami Sekarang" [ref=f18e61] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/whatsapp
+  - contentinfo [ref=f18e65]:
+    - generic [ref=f18e66]:
+      - generic [ref=f18e67]:
+        - generic [ref=f18e68]:
+          - link "SELI, kembali ke Beranda" [ref=f18e69] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000
+            - strong [ref=f18e74]: SELI
+          - paragraph [ref=f18e75]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+          - link "selicorp@selicorp.com" [ref=f18e76] [cursor=pointer]:
+            - /url: mailto:selicorp@selicorp.com
+        - navigation "Jelajahi" [ref=f18e81]:
+          - heading "Jelajahi" [level=2] [ref=f18e82]
+          - list [ref=f18e83]:
+            - listitem [ref=f18e84]:
+              - link "Beranda" [ref=f18e85] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000
+            - listitem [ref=f18e86]:
+              - link "Layanan" [ref=f18e87] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services
+            - listitem [ref=f18e88]:
+              - link "Referensi" [ref=f18e89] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/projects
+            - listitem [ref=f18e90]:
+              - link "Tentang Kami" [ref=f18e91] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/about
+            - listitem [ref=f18e92]:
+              - link "Kontak" [ref=f18e93] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/contact
+        - navigation "Layanan Kami" [ref=f18e94]:
+          - heading "Layanan Kami" [level=2] [ref=f18e95]
+          - list [ref=f18e96]:
+            - listitem [ref=f18e97]:
+              - link "Web Programming" [ref=f18e98] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/web-programming
+            - listitem [ref=f18e99]:
+              - link "Software Development" [ref=f18e100] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/software-development
+            - listitem [ref=f18e101]:
+              - link "Company Profile & UMKM" [ref=f18e102] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/company-profile
+            - listitem [ref=f18e103]:
+              - link "Redesain Website" [ref=f18e104] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/redesain-website
+        - generic [ref=f18e105]:
+          - heading "Hubungi Kami" [level=2] [ref=f18e106]
+          - generic [ref=f18e107]:
+            - link "Kontak & kerja sama" [ref=f18e108] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+              - text: Kontak & kerja sama
+              - generic [aria-hidden] [ref=f18e109]: ↗
+            - link "WhatsApp · 1234567890" [ref=f18e110] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/whatsapp
+            - link "Yogyakarta, Indonesia" [ref=f18e111] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=Jln.+Ngadinegaran+MJ+III+No.+144%2C+Mantrijeron%2C+Kota+Yogyakarta%2C+DI+Yogyakarta+55143
+      - generic [ref=f18e112]:
+        - paragraph [ref=f18e113]: © 2026 PT Semanggi Lentera Indonesia. Hak Cipta Dilindungi.
+        - link "Kembali ke atas" [ref=f18e114] [cursor=pointer]:
+          - /url: "#main-content"
+          - text: Kembali ke atas ↑
+  - link "Konsultasi sekarang melalui WhatsApp" [ref=f18e115] [cursor=pointer]:
+    - /url: http://127.0.0.1:8000/whatsapp

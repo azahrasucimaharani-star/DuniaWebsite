@@ -1,0 +1,142 @@
+- generic [active] [ref=f2e1]:
+  - link "Lewati ke konten utama" [ref=f2e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f2e3]:
+    - generic [ref=f2e4]:
+      - link "SELI, kembali ke Beranda" [ref=f2e5] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000
+        - strong [ref=f2e10]: SELI
+      - button "Buka menu navigasi" [ref=f2e11] [cursor=pointer]
+  - main [ref=f2e14]:
+    - region "Kami membangun solusi digital untuk bisnis Anda" [ref=f2e15]:
+      - generic [ref=f2e71]:
+        - paragraph [ref=f2e72]:
+          - generic [aria-hidden] [ref=f2e73]: ✦
+          - text: Software House · Yogyakarta
+        - heading "Kami membangun solusi digital untuk bisnis Anda" [level=1] [ref=f2e74]
+        - paragraph [ref=f2e75]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+        - generic [ref=f2e76]:
+          - link "Lihat Layanan" [ref=f2e77] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/services
+          - link "Hubungi Kami" [ref=f2e81] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/contact
+        - generic "Statistik SELI" [ref=f2e83]:
+          - generic [ref=f2e84]:
+            - strong [ref=f2e85]: 13+
+            - generic [ref=f2e86]: Proyek selesai
+          - generic [ref=f2e87]:
+            - strong [ref=f2e88]: 1+
+            - generic [ref=f2e89]: Tahun pengalaman
+          - generic [ref=f2e90]:
+            - strong [ref=f2e91]: 25%
+            - generic [ref=f2e92]: Klien puas
+    - region "Partner transformasi digital, bukan sekadar vendor." [ref=f2e93]:
+      - generic [ref=f2e94]:
+        - text: 01 / Profil
+        - heading "Partner transformasi digital, bukan sekadar vendor." [level=2] [ref=f2e95]
+        - paragraph [ref=f2e96]: PT Semanggi Lentera Indonesia hadir untuk menyederhanakan tantangan bisnis menjadi pengalaman digital yang cepat, aman, dan mudah dikembangkan. Kami bekerja dekat dengan klien sejak pemetaan kebutuhan hingga dukungan setelah peluncuran.
+      - generic [ref=f2e97]:
+        - text: 02 / Cara Kerja
+        - list [ref=f2e98]:
+          - listitem [ref=f2e99]:
+            - generic [ref=f2e100]: "01"
+            - strong [ref=f2e101]: Memahami konteks sebelum memilih teknologi.
+          - listitem [ref=f2e102]:
+            - generic [ref=f2e103]: "02"
+            - strong [ref=f2e104]: Menjaga kualitas engineering dan komunikasi.
+          - listitem [ref=f2e105]:
+            - generic [ref=f2e106]: "03"
+            - strong [ref=f2e107]: Mendampingi sistem untuk tumbuh jangka panjang.
+    - region "Visi dan Misi" [ref=f2e108]:
+      - generic [ref=f2e109]:
+        - generic [ref=f2e110]: Arah Kami
+        - heading "Visi dan Misi" [level=2] [ref=f2e112]
+      - generic [ref=f2e113]:
+        - article [ref=f2e114]:
+          - text: Visi
+          - heading "Menjadi lentera bagi transformasi digital Indonesia." [level=3] [ref=f2e115]
+          - paragraph [ref=f2e116]: Membantu lebih banyak bisnis memanfaatkan teknologi yang relevan, inklusif, dan berkelanjutan.
+        - article [ref=f2e117]:
+          - text: Misi
+          - heading "Membangun dengan empati, ketelitian, dan dampak nyata." [level=3] [ref=f2e118]
+          - list [ref=f2e119]:
+            - listitem [ref=f2e120]: Memahami konteks bisnis sebelum memilih teknologi.
+            - listitem [ref=f2e121]: Menjaga kualitas engineering dan komunikasi.
+            - listitem [ref=f2e122]: Mendampingi pertumbuhan sistem dalam jangka panjang.
+    - region "Satu tim, banyak sudut pandang" [ref=f2e123]:
+      - generic [ref=f2e124]:
+        - generic [ref=f2e125]: Tim Multidisiplin
+        - heading "Satu tim, banyak sudut pandang" [level=2] [ref=f2e127]
+        - paragraph [ref=f2e128]: Strategist, designer, engineer, dan quality assurance bekerja dalam satu alur yang terbuka.
+      - generic "Disiplin dalam tim SELI" [ref=f2e129]:
+        - generic [ref=f2e130]: Strategy
+        - generic [ref=f2e131]: UX Design
+        - strong [ref=f2e132]: SELI
+        - generic [ref=f2e133]: Engineering
+        - generic [ref=f2e134]: Quality
+    - region "Mari Tumbuh Bersama SELI" [ref=f2e135]:
+      - generic [ref=f2e137]:
+        - generic [ref=f2e138]: Mari Mulai
+        - heading "Mari Tumbuh Bersama SELI" [level=2] [ref=f2e140]
+        - paragraph [ref=f2e141]: Ceritakan arah bisnis Anda dan temukan langkah digital yang paling masuk akal.
+        - link "Hubungi Kami Sekarang" [ref=f2e142] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/whatsapp
+  - contentinfo [ref=f2e146]:
+    - generic [ref=f2e148]:
+      - generic [ref=f2e149]:
+        - link [ref=f2e150] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000
+          - strong [ref=f2e155]: SELI
+        - paragraph [ref=f2e156]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+      - generic [ref=f2e157]:
+        - generic [ref=f2e158]:
+          - heading "Navigasi" [level=2] [ref=f2e159]
+          - list [ref=f2e160]:
+            - listitem [ref=f2e161]:
+              - link "Beranda" [ref=f2e162] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000
+            - listitem [ref=f2e163]:
+              - link "Tentang Kami" [ref=f2e164] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/about
+            - listitem [ref=f2e165]:
+              - link "Layanan" [ref=f2e166] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services
+            - listitem [ref=f2e167]:
+              - link "Produk" [ref=f2e168] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/products
+            - listitem [ref=f2e169]:
+              - link "Referensi" [ref=f2e170] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/projects
+            - listitem [ref=f2e171]:
+              - link "Blog" [ref=f2e172] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/blogs
+            - listitem [ref=f2e173]:
+              - link "Kontak" [ref=f2e174] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/contact
+        - generic [ref=f2e175]:
+          - heading "Layanan" [level=2] [ref=f2e176]
+          - list [ref=f2e177]:
+            - listitem [ref=f2e178]:
+              - link "Software Development" [ref=f2e179] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/software-development
+            - listitem [ref=f2e180]:
+              - link "Web Programming" [ref=f2e181] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services#section-webprog
+        - generic [ref=f2e182]:
+          - heading "Kontak" [level=2] [ref=f2e183]
+          - generic [ref=f2e184]:
+            - link "Jln. Ngadinegaran MJ III No. 144, Mantrijeron, Kota Yogyakarta, DI Yogyakarta 55143" [ref=f2e185] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=Jln.+Ngadinegaran+MJ+III+No.+144%2C+Mantrijeron%2C+Kota+Yogyakarta%2C+DI+Yogyakarta+55143
+            - link "1234567890" [ref=f2e186] [cursor=pointer]:
+              - /url: tel:+1234567890
+            - link "Chat via WhatsApp" [ref=f2e187] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/whatsapp
+            - link "selicorp@selicorp.com" [ref=f2e188] [cursor=pointer]:
+              - /url: mailto:selicorp@selicorp.com
+      - generic [ref=f2e189]:
+        - paragraph [ref=f2e190]: © 2026 PT Semanggi Lentera Indonesia. Hak Cipta Dilindungi.
+        - link "Kembali ke atas" [ref=f2e191] [cursor=pointer]:
+          - /url: "#main-content"
+          - text: Kembali ke atas ↑
+  - link "Konsultasi sekarang melalui WhatsApp" [ref=f2e192] [cursor=pointer]:
+    - /url: http://127.0.0.1:8000/whatsapp

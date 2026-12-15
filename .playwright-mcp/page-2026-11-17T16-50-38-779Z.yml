@@ -1,0 +1,180 @@
+- generic [active] [ref=f14e1]:
+  - link "Lewati ke konten utama" [ref=f14e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f14e3]:
+    - generic [ref=f14e4]:
+      - link "SELI, kembali ke Beranda" [ref=f14e5] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000
+        - strong [ref=f14e10]: SELI
+      - navigation "Navigasi utama" [ref=f14e11]:
+        - list [ref=f14e12]:
+          - listitem [ref=f14e13]:
+            - link "Beranda" [ref=f14e14] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000
+          - listitem [ref=f14e15]:
+            - link "Tentang Kami" [ref=f14e16] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/about
+          - listitem [ref=f14e17]:
+            - button "Layanan" [ref=f14e18] [cursor=pointer]
+          - listitem [ref=f14e21]:
+            - link "Referensi" [ref=f14e22] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/projects
+          - listitem [ref=f14e23]:
+            - link "Blog" [ref=f14e24] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/blogs
+          - listitem [ref=f14e25]:
+            - link "Kontak" [ref=f14e26] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+      - link "Hubungi Kami" [ref=f14e27] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/whatsapp
+  - main [ref=f14e31]:
+    - region "Ceritakan Kebutuhan Anda. Kami bantu mewujudkannya." [ref=f14e32]:
+      - generic [ref=f14e35]:
+        - paragraph [ref=f14e36]: Konsultasi gratis · Respons kurang dari 24 jam
+        - heading [level=1] [ref=f14e38]:
+          - text: Ceritakan Kebutuhan Anda. Kami bantu
+          - emphasis [ref=f14e39]: mewujudkannya.
+        - generic [ref=f14e40]:
+          - link "Chat WhatsApp" [ref=f14e41] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/whatsapp
+          - link "Kirim Pesan" [ref=f14e42] [cursor=pointer]:
+            - /url: "#contact-form"
+    - region "Siap berdiskusi? Pilih cara paling nyaman untuk Anda." [ref=f14e48]:
+      - generic [ref=f14e49]:
+        - generic [ref=f14e50]:
+          - generic [ref=f14e51]: Mulai Percakapan
+          - heading "Siap berdiskusi? Pilih cara paling nyaman untuk Anda." [level=2] [ref=f14e52]
+          - paragraph [ref=f14e53]: Bagikan kebutuhan Anda melalui formulir atau hubungi tim kami langsung. Kami akan membantu memetakan langkah awal yang realistis.
+        - generic [ref=f14e54]:
+          - generic [ref=f14e55]:
+            - article [ref=f14e56]:
+              - text: 01 / Informasi
+              - heading "Datang atau hubungi kami" [level=3] [ref=f14e57]
+              - generic [ref=f14e58]:
+                - generic [ref=f14e59]:
+                  - generic [ref=f14e60]: Alamat
+                  - paragraph [ref=f14e61]: Jln. Ngadinegaran MJ III No. 144, Mantrijeron, Kota Yogyakarta, DI Yogyakarta 55143
+                - generic [ref=f14e62]:
+                  - generic [ref=f14e63]: Email
+                  - link "selicorp@selicorp.com" [ref=f14e64] [cursor=pointer]:
+                    - /url: mailto:selicorp@selicorp.com
+                - generic [ref=f14e65]:
+                  - generic [ref=f14e66]: WhatsApp
+                  - link "1234567890" [ref=f14e67] [cursor=pointer]:
+                    - /url: http://127.0.0.1:8000/whatsapp
+                - generic [ref=f14e68]:
+                  - generic [ref=f14e69]: Jam kerja
+                  - paragraph [ref=f14e70]: Senin–Jumat · 09.00–17.00 WIB
+              - link "Chat via WhatsApp" [ref=f14e71] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/whatsapp
+            - iframe [ref=f14e74]:
+              - generic [ref=f15e2]:
+                - region "Map" [ref=f15e3]
+                - generic:
+                  - generic [ref=f15e4]:
+                    - button "Zoom In" [ref=f15e5] [cursor=pointer]
+                    - button "Zoom Out" [ref=f15e7] [cursor=pointer]
+                  - group [ref=f15e9]:
+                    - generic [ref=f15e10]:
+                      - text: ©
+                      - link "OpenStreetMap contributors" [ref=f15e11] [cursor=pointer]:
+                        - /url: /copyright
+                      - text: ♥️
+                      - link "Make a Donation" [ref=f15e12] [cursor=pointer]:
+                        - /url: https://supporting.openstreetmap.org
+                      - text: .
+                      - link "Website and API terms" [ref=f15e13] [cursor=pointer]:
+                        - /url: https://wiki.osmfoundation.org/wiki/Terms_of_Use
+          - generic [ref=f14e75]:
+            - generic [ref=f14e76]:
+              - generic [ref=f14e77]: 02 / Formulir
+              - heading "Kirim detail singkat" [level=3] [ref=f14e78]
+            - generic [ref=f14e79]:
+              - generic [ref=f14e80]:
+                - generic [ref=f14e81]: Nama
+                - textbox "Nama" [ref=f14e82]
+                - paragraph [ref=f14e83]: Nama lengkap atau nama perusahaan.
+              - generic [ref=f14e84]:
+                - generic [ref=f14e85]:
+                  - generic [ref=f14e86]: Email
+                  - textbox "Email" [ref=f14e87]
+                - generic [ref=f14e88]:
+                  - generic [ref=f14e89]: Telepon
+                  - textbox "Telepon" [ref=f14e90]
+              - generic [ref=f14e91]:
+                - generic [ref=f14e92]: Jenis layanan
+                - combobox "Jenis layanan" [ref=f14e93]:
+                  - option "Pilih layanan" [selected]
+                  - option "Software Development"
+                  - option "Web Programming"
+                  - option "Company Profile & UMKM"
+                  - option "Landing Page"
+                  - option "Custom Development"
+                  - option "Redesain Website"
+                  - option "Perbaikan Website"
+              - generic [ref=f14e94]:
+                - generic [ref=f14e95]: Pesan
+                - textbox "Pesan" [ref=f14e96]
+              - button "Kirim Pesan" [ref=f14e97] [cursor=pointer]
+  - contentinfo [ref=f14e101]:
+    - generic [ref=f14e102]:
+      - generic [ref=f14e103]:
+        - generic [ref=f14e104]:
+          - link "SELI, kembali ke Beranda" [ref=f14e105] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000
+            - strong [ref=f14e110]: SELI
+          - paragraph [ref=f14e111]: PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+          - link "selicorp@selicorp.com" [ref=f14e112] [cursor=pointer]:
+            - /url: mailto:selicorp@selicorp.com
+        - navigation "Jelajahi" [ref=f14e117]:
+          - heading "Jelajahi" [level=2] [ref=f14e118]
+          - list [ref=f14e119]:
+            - listitem [ref=f14e120]:
+              - link "Beranda" [ref=f14e121] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000
+            - listitem [ref=f14e122]:
+              - link "Layanan" [ref=f14e123] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services
+            - listitem [ref=f14e124]:
+              - link "Referensi" [ref=f14e125] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/projects
+            - listitem [ref=f14e126]:
+              - link "Tentang Kami" [ref=f14e127] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/about
+            - listitem [ref=f14e128]:
+              - link "Kontak" [ref=f14e129] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/contact
+        - navigation "Layanan Kami" [ref=f14e130]:
+          - heading "Layanan Kami" [level=2] [ref=f14e131]
+          - list [ref=f14e132]:
+            - listitem [ref=f14e133]:
+              - link "Web Programming" [ref=f14e134] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/web-programming
+            - listitem [ref=f14e135]:
+              - link "Software Development" [ref=f14e136] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/software-development
+            - listitem [ref=f14e137]:
+              - link "Company Profile & UMKM" [ref=f14e138] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/company-profile
+            - listitem [ref=f14e139]:
+              - link "Redesain Website" [ref=f14e140] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/services/detail/redesain-website
+        - generic [ref=f14e141]:
+          - heading "Hubungi Kami" [level=2] [ref=f14e142]
+          - generic [ref=f14e143]:
+            - link "Kontak & kerja sama" [ref=f14e144] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/contact
+              - text: Kontak & kerja sama
+              - generic [aria-hidden] [ref=f14e145]: ↗
+            - link "WhatsApp · 1234567890" [ref=f14e146] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/whatsapp
+            - link "Yogyakarta, Indonesia" [ref=f14e147] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=Jln.+Ngadinegaran+MJ+III+No.+144%2C+Mantrijeron%2C+Kota+Yogyakarta%2C+DI+Yogyakarta+55143
+      - generic [ref=f14e148]:
+        - paragraph [ref=f14e149]: © 2026 PT Semanggi Lentera Indonesia. Hak Cipta Dilindungi.
+        - link "Kembali ke atas" [ref=f14e150] [cursor=pointer]:
+          - /url: "#main-content"
+          - text: Kembali ke atas ↑
+  - link "Konsultasi sekarang melalui WhatsApp" [ref=f14e151] [cursor=pointer]:
+    - /url: http://127.0.0.1:8000/whatsapp
+    - generic [ref=f14e155]: Konsultasi Sekarang
